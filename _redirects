@@ -8,3 +8,7 @@
 /index         /website      302
 /portfolio/    /portfolio    301
 /website/      /website      301
+
+# Old CV links (shared before Dec 2026) point to the current role-specific CVs
+/assets/Deepak-Bharadwaj-CV.pdf                 /assets/Deepak-Bharadwaj-Staff-Software-Engineer-CV.pdf   302
+/assets/Deepak%20Bharadwaj%20-%20Resume.pdf     /assets/Deepak-Bharadwaj-Technical-Product-Manager-CV.pdf 302

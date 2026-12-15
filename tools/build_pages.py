@@ -183,12 +183,12 @@ HONORS = """            <div class="about-side-card">
             </div>"""
 
 
-def about(creds, paras, other_href, other_label, at_a_glance):
+def about(tagline, creds, paras, other_href, other_label, at_a_glance):
     p = "\n".join(f"              <p>{x}</p>" for x in paras)
     glance = "\n".join(f'                <li><strong class="text-accent">{k}:</strong> {v}</li>' for k, v in at_a_glance)
     return f"""    <section class="section-editorial about-section" id="about">
       <div class="section-container">
-{section_head('05', 'ABOUT', 'berry', 'About', 'Engineer by training, product owner by practice.')}
+{section_head('05', 'ABOUT', 'berry', 'About', tagline)}
         <div class="about-grid-editorial">
           <div class="about-bio-card">
             <div class="about-profile-header">
@@ -419,8 +419,8 @@ WEBSITE = {
     ],
     "career_desc": "SAP Labs enterprise systems, then founding-engineer ownership of a multi-tenant EV charging platform.",
     "career": [
-        ("2023 — Now", "Staff Software Engineer &amp; Technical Product Manager", "Elocity · Bangalore", "AI · ARCHITECTURE", "mint",
-         "Platform architecture and technical product direction at a smart electric vehicle charging technology company. Shipped Ops Copilot (LLM, MCP, RAG), took EVLM from scratch to production in about three months, led the payments and identity redesign (5&times; concurrent sessions), and managed 10+ direct reports.", True),
+        ("2023 — Now", "Staff Software Engineer", "Elocity · Bangalore", "AI · ARCHITECTURE", "mint",
+         "Platform architecture and technical direction at a smart electric vehicle charging technology company. Shipped Ops Copilot (LLM, MCP, RAG), took EVLM from scratch to production in about three months, led the payments and identity redesign (5&times; concurrent sessions), and managed 10+ direct reports.", True),
         ("2022 — 2023", "Senior Software Engineer", "Elocity · Bangalore", "DISTRIBUTED SYSTEMS", "coral",
          "Founding engineer on the platform team. Built CPMS, AMS identity, payments, billing and tariffs from scratch in NestJS, PostgreSQL, Elasticsearch and Kafka; scaled EKS to 500K+ daily transactions at 99.9% availability; GitOps with Helm and Argo CD."),
         CAREER_SAP,
@@ -428,9 +428,10 @@ WEBSITE = {
     ],
     "builds_desc": "Designed, built and run solo, for real users.",
     "builds": BUILDS_ENG,
-    "about": ("Backend, platform &amp; AI engineer · Product-minded",
+    "about": ("Nine years of backend, platform and AI engineering.",
+              "Backend, platform &amp; AI engineer",
               ["At <strong>SAP Labs</strong> I learned correctness under concurrency, building for banks and insurers.",
-               "At <strong>Elocity</strong> I helped build a multi-tenant EV charging platform from scratch, ran product for it, and now build AI on top of it. Running product taught me to question what needs building, and then build it to stay up."],
+               "At <strong>Elocity</strong> I helped build a multi-tenant EV charging platform from scratch as a founding engineer, scaled it to 500K+ daily transactions, and now build production AI on top of it. I build only what is needed, and build it to stay up."],
               "portfolio", "Product view of this work",
               [("Now", "LLM assistants with MCP, RAG and evals on a live platform"),
                ("Scale", "500K+ daily transactions at 99.9% availability"),
@@ -479,7 +480,7 @@ PORTFOLIO = {
              sub="Owned the end-to-end lifecycle of a B2B charging platform for operators, utilities and fleets, running at 99.9% uptime.",
              badge="Platform Product", corp="Elocity", metric="500K+ txns/day",
              problem="Fast-growing operator accounts and bursty charging peaks strained a platform where requests were tightly coupled.",
-             role="Product owner and architect: PRDs and system specs, roadmap prioritization with B2B customers and utilities, and the event-driven architecture behind it.",
+             role="Product owner: PRDs and system specs, roadmap prioritization with B2B customers and utilities, and the architecture trade-offs behind it.",
              bullets_label="WHAT I DROVE",
              bullets=[("Event-driven core", "Kafka-backed microservices absorb peaks without slowing users."),
                       ("Performance", "Redis caching and PostgreSQL tuning on the busiest paths."),
@@ -504,7 +505,7 @@ PORTFOLIO = {
              sub="Managed 10+ engineers as direct reports and ran delivery on PRDs, OKRs, SQL analytics and A/B experiments.",
              badge="Leadership", corp="Elocity", metric="10+ reports",
              problem="A growing customer base asked for divergent features while one platform team had to keep shipping reliably.",
-             role="Dual Technical Product Manager and Staff Engineer: owned the roadmap and the team delivering it.",
+             role="Technical Product Manager: owned the roadmap and led the team delivering it.",
              bullets_label="HOW I RAN IT",
              bullets=[("People", "hiring, interviews, performance reviews, 1:1s and career growth."),
                       ("Delivery", "Agile / Scrum in Jira: sprint planning, backlog prioritization, release coordination."),
@@ -533,7 +534,7 @@ PORTFOLIO = {
     ],
     "career_desc": "From enterprise engineering at SAP Labs to owning product and architecture for a multi-tenant EV charging platform.",
     "career": [
-        ("2023 — Now", "Technical Product Manager &amp; Staff Software Engineer", "Elocity · Bangalore", "AI · PRODUCT", "mint",
+        ("2023 — Now", "Technical Product Manager", "Elocity · Bangalore", "AI · PRODUCT", "mint",
          "Product lifecycle for a multi-tenant B2B EV charging SaaS at a smart electric vehicle charging technology company. Drove AI product strategy and shipped Ops Copilot; took EVLM from concept to production in about three months; led the payments and identity redesign (5&times; concurrent sessions); managed 10+ direct reports.", True),
         ("2022 — 2023", "Senior Software Engineer", "Elocity · Bangalore", "DISTRIBUTED SYSTEMS", "coral",
          "Founding engineer on the platform team: built CPMS, identity, payments, billing and tariffs from scratch, and scaled the platform to 500K+ daily transactions at 99.9% availability."),
@@ -542,7 +543,8 @@ PORTFOLIO = {
     ],
     "builds_desc": "Products I scoped, built and shipped on my own for real users.",
     "builds": BUILDS_PM,
-    "about": ("AI &amp; platform product leader · Engineer by training",
+    "about": ("Product leader with an engineer's depth.",
+              "AI &amp; platform product leader",
               ["I started in enterprise systems at <strong>SAP Labs</strong>, building for banks and insurers.",
                "At <strong>Elocity</strong> I helped build a multi-tenant EV charging platform as a founding engineer, then moved into product: roadmaps, PRDs and AI products, with enough engineering depth to make the trade-offs myself."],
               "website", "Engineering view of this work",
@@ -637,17 +639,17 @@ if __name__ == "__main__":
         ROOT / "website.html", WEBSITE,
         meta=[
             (r"<title>.*?</title>", "<title>Deepak Bharadwaj — Staff Software Engineer · AI Systems, Distributed Platforms &amp; EV Charging</title>"),
-            (r'<meta name="description" content="[^"]*">', '<meta name="description" content="Deepak Bharadwaj: staff software engineer and technical product manager. Production LLM assistants (MCP, RAG, evals), event-driven platforms at 500K+ daily transactions and 99.9% availability, EV charging and enterprise banking systems.">'),
+            (r'<meta name="description" content="[^"]*">', '<meta name="description" content="Deepak Bharadwaj: staff software engineer. Production LLM assistants (MCP, RAG, evals), event-driven platforms at 500K+ daily transactions and 99.9% availability, EV charging and enterprise banking systems.">'),
             (r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Deepak Bharadwaj — Staff Software Engineer · AI Systems &amp; Distributed Platforms">'),
             (r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="Production LLM assistants on MCP and RAG, event-driven platforms at 500K+ daily transactions, multi-tenant identity and payments.">'),
             (r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="Deepak Bharadwaj — Systems × AI">'),
             (r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="Staff software engineer building production AI and high-throughput distributed systems.">'),
-            (r'<span class="nav-brand__sub">SYSTEMS &times; PLATFORM</span>', '<span class="nav-brand__sub">SYSTEMS &times; AI</span>'),
+            (r'<span class="nav-brand__sub">SYSTEMS &times; (?:PLATFORM|AI)</span>', '<span class="nav-brand__sub">SYSTEMS &times; AI</span>'),
         ],
         hero=[
-            (r'<div class="hero-profile-role-line">.*?</div>', '<div class="hero-profile-role-line">\n              Staff Software Engineer &middot; Technical Product Manager\n            </div>'),
+            (r'<div class="hero-profile-role-line">.*?</div>', '<div class="hero-profile-role-line">\n              Staff Software Engineer &middot; Distributed Systems &amp; AI\n            </div>'),
             (r'<span class="hero-title-main">.*?</span>', '<span class="hero-title-main">AI and distributed systems that</span>'),
-            (r'<p class="hero-subtitle">.*?</p>', '<p class="hero-subtitle">\n          Nine years shipping <strong class="text-accent">production LLM assistants</strong> (MCP, RAG, evals), <strong class="text-accent">event-driven platforms</strong> at 500K+ daily transactions, and <strong class="text-accent">EV charging &amp; banking</strong> systems as founding engineer, architect and product owner.\n        </p>'),
+            (r'<p class="hero-subtitle">.*?</p>', '<p class="hero-subtitle">\n          Nine years shipping <strong class="text-accent">production LLM assistants</strong> (MCP, RAG, evals), <strong class="text-accent">event-driven platforms</strong> at 500K+ daily transactions, and <strong class="text-accent">EV charging &amp; banking</strong> systems as founding engineer and architect.\n        </p>'),
             (r'<div class="hero-metric-strip".*?</div>\s*</div>\s*</div>\s*(?=</section>)',
              stat_strip([("500K+", "Daily Transactions", "Event-driven EV charging platform"),
                          ("99.9%", "Availability", "Multi-tenant services on AWS EKS"),
@@ -662,21 +664,21 @@ if __name__ == "__main__":
         ROOT / "portfolio.html", PORTFOLIO,
         meta=[
             (r"<title>.*?</title>", "<title>Deepak Bharadwaj — Technical Product Manager · AI Products, Platforms &amp; EV Charging</title>"),
-            (r'<meta name="description" content="[^"]*">', '<meta name="description" content="Deepak Bharadwaj: technical product manager and staff engineer. AI products on LLMs, MCP and RAG; a multi-tenant EV charging SaaS at 500K+ daily transactions and 99.9% uptime; a utility product taken from concept to production in three months.">'),
+            (r'<meta name="description" content="[^"]*">', '<meta name="description" content="Deepak Bharadwaj: technical product manager. AI products on LLMs, MCP and RAG; a multi-tenant EV charging SaaS at 500K+ daily transactions and 99.9% uptime; a utility product taken from concept to production in three months.">'),
             (r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="Deepak Bharadwaj — Technical Product Manager · AI &amp; Platform Products">'),
             (r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="AI products on LLMs, MCP and RAG; multi-tenant EV charging SaaS at 500K+ daily transactions; enterprise banking software at SAP Labs.">'),
             (r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="Deepak Bharadwaj — Product × AI × Systems">'),
             (r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="Technical product manager building AI and platform products with hands-on engineering depth.">'),
         ],
         hero=[
-            (r'<div class="hero-profile-role-line">.*?</div>', '<div class="hero-profile-role-line">\n              Technical Product Manager &middot; Staff Software Engineer\n            </div>'),
+            (r'<div class="hero-profile-role-line">.*?</div>', '<div class="hero-profile-role-line">\n              Technical Product Manager &middot; AI &amp; Platform Products\n            </div>'),
             (r'<p class="hero-subtitle">.*?</p>', '<p class="hero-subtitle">\n          Nine years from engineer to product leader: <strong class="text-accent">AI products</strong> on LLMs, MCP and RAG, a <strong class="text-accent">multi-tenant EV charging SaaS</strong> at 500K+ daily transactions, and <strong class="text-accent">enterprise banking</strong> software at SAP Labs.\n        </p>'),
             (r'<div class="hero-metric-strip".*?</div>\s*</div>\s*</div>\s*(?=</section>)',
              stat_strip([("500K+", "Daily Transactions", "Multi-tenant B2B SaaS"),
                          ("99.9%", "Uptime", "Mission-critical EV charging"),
                          ("~3 Mo", "Concept to Production", "EVLM greenfield utility product"),
                          ("5&times;", "Concurrent Sessions", "Payments &amp; identity redesign")]) + "\n\n      </div>\n    "),
-            (r'<span class="geo-text-full">SLA UPTIME</span>\s*<span class="geo-text-mob">SLA</span>',
+            (r'<span class="geo-text-full">(?:SLA )?UPTIME</span>\s*<span class="geo-text-mob">(?:SLA|UPTIME)</span>',
              '<span class="geo-text-full">UPTIME</span>\n                <span class="geo-text-mob">UPTIME</span>'),
         ] + pill_edits([
             ("geo-pill--aiml geo-pill--teal", "LLM · MCP · RAG", "AI", "Ops Copilot: natural-language analytics &amp; diagnostics"),
