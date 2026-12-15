@@ -1,11 +1,10 @@
-# Cloudflare Pages Routing & Rewrites
-# Product-track page:     deepak-bharadwaj.com/portfolio  -> index.html
-# Engineering-track page: deepak-bharadwaj.com/website    -> website.html
-# (Cloudflare Pages serves website.html at /website automatically; the
-#  trailing-slash variant is normalised below so both links resolve.)
+# Cloudflare Pages routing
+# Landing page:           deepak-bharadwaj.com/          -> /website (engineering view)
+# Engineering view:       deepak-bharadwaj.com/website   -> website.html
+# Product view:           deepak-bharadwaj.com/portfolio -> portfolio.html
+# (Cloudflare Pages serves *.html at the extension-less path automatically.)
 
-/portfolio              /index.html             200
-/portfolio/             /index.html             200
-/portfolio/*            /:splat                 200
-
-/website/               /website                301
+/              /website      302
+/index         /website      302
+/portfolio/    /portfolio    301
+/website/      /website      301

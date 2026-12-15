@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deepak Bharadwaj — Staff Software Engineer · Distributed Systems, AI Agents &amp; Platform</title>
-  <meta name="description" content="Deepak Bharadwaj: Staff-level software engineer with nine years building event-driven, multi-tenant distributed systems — EV charging platforms at 500K+ daily transactions and enterprise banking connectors at SAP Labs.">
+  <title>Deepak Bharadwaj — Staff Software Engineer · AI Systems, Distributed Platforms &amp; EV Charging</title>
+  <meta name="description" content="Deepak Bharadwaj: staff software engineer and technical product manager. Production LLM assistants (MCP, RAG, evals), event-driven platforms at 500K+ daily transactions and 99.9% availability, EV charging and enterprise banking systems.">
   <meta name="author" content="Deepak Bharadwaj">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://deepak-bharadwaj.com/website">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="Deepak Bharadwaj — Staff Software Engineer · Distributed Systems &amp; AI Agents">
-  <meta property="og:description" content="Event-driven platforms, multi-tenant identity, payment state machines, and Kubernetes infrastructure — designed, built, and operated end to end.">
+  <meta property="og:title" content="Deepak Bharadwaj — Staff Software Engineer · AI Systems &amp; Distributed Platforms">
+  <meta property="og:description" content="Production LLM assistants on MCP and RAG, event-driven platforms at 500K+ daily transactions, multi-tenant identity and payments.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://deepak-bharadwaj.com/website">
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Deepak Bharadwaj — Systems × Platform">
-  <meta name="twitter:description" content="Staff-level backend and platform engineer building reliable, high-throughput distributed systems.">
+  <meta name="twitter:title" content="Deepak Bharadwaj — Systems × AI">
+  <meta name="twitter:description" content="Staff software engineer building production AI and high-throughput distributed systems.">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -61,6 +61,10 @@
       .eng-decision-table td:nth-child(2)::before { content: 'Why: '; font-weight: 700; color: var(--text); }
       .eng-decision-table td:nth-child(3)::before { content: 'Trade-off: '; font-weight: 700; color: var(--text); }
     }
+      .outcome-stat-row + .case-stack-label { margin-top: 1.25rem; }
+    .case-box--metric .cap-pill-list li { font-size: 0.78rem; }
+    .cross-view-link { font-weight: 700; text-decoration: none; border-bottom: 1.5px solid currentColor; }
+    .footer-credit a { color: inherit; }
   </style>
 </head>
 <body>
@@ -85,16 +89,13 @@
           <span class="nav-brand__mark">DB</span>
           <div class="nav-brand__meta">
             <span class="nav-brand__name">DEEPAK BHARADWAJ</span>
-            <span class="nav-brand__sub">SYSTEMS &times; PLATFORM</span>
+            <span class="nav-brand__sub">SYSTEMS &times; AI</span>
           </div>
         </a>
 
         <ul class="nav-links" id="nav-menu" role="list">
-          <li><a href="#projects" class="nav-link">Systems <span class="nav-caret">▾</span></a></li>
-          <li><a href="#highlights" class="nav-link">Highlights <span class="nav-caret">▾</span></a></li>
-          <li><a href="#approach" class="nav-link">Principles <span class="nav-caret">▾</span></a></li>
-          <li><a href="#platform" class="nav-link">Platform <span class="nav-caret">▾</span></a></li>
-          <li><a href="#capabilities" class="nav-link">Stack</a></li>
+          <li><a href="#projects" class="nav-link">Work</a></li>
+          <li><a href="#capabilities" class="nav-link">Expertise</a></li>
           <li><a href="#career" class="nav-link">Career</a></li>
           <li><a href="#builds" class="nav-link">Builds</a></li>
           <li><a href="#about" class="nav-link">About</a></li>
@@ -146,13 +147,13 @@
               <span class="hero-profile-location">Bangalore, India</span>
             </div>
             <div class="hero-profile-role-line">
-              Staff Software Engineer &middot; Distributed Systems &amp; Platform Architecture
+              Staff Software Engineer &middot; Technical Product Manager
             </div>
           </div>
         </div>
 
         <h1 class="hero-title">
-          <span class="hero-title-main">Designing distributed systems that</span>
+          <span class="hero-title-main">AI and distributed systems that</span>
           <span class="hero-title-highlight">
             <em class="serif-italic">hold up in production.</em>
             <svg class="sketch-underline" viewBox="0 0 460 22" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -163,12 +164,12 @@
         </h1>
 
         <p class="hero-subtitle">
-          Nine years of backend and platform engineering with founding-engineer ownership: from service boundaries and data models to Kubernetes, edge security, and on-call. Event-driven <strong class="text-accent">EV charging platforms</strong>, multi-tenant <strong class="text-accent">identity &amp; payments</strong>, enterprise <strong class="text-accent">banking connectors</strong>, and production <strong class="text-accent">LLM assistants</strong> built on MCP, RAG and eval-gated releases.
+          Nine years shipping <strong class="text-accent">production LLM assistants</strong> (MCP, RAG, evals), <strong class="text-accent">event-driven platforms</strong> at 500K+ daily transactions, and <strong class="text-accent">EV charging &amp; banking</strong> systems as founding engineer, architect and product owner.
         </p>
 
         <div class="hero-cta-group">
           <a href="#projects" class="btn-coral">
-            <span class="btn-coral__text">Explore System Breakdowns</span>
+            <span class="btn-coral__text">See Selected Work</span>
             <span class="btn-coral__icon" aria-hidden="true">↗</span>
           </a>
           <a href="#contact" class="btn-ghost-editorial">
@@ -237,8 +238,8 @@
             </div>
             <div class="geo-pill geo-pill--aiml geo-pill--teal">
               <span class="geo-pill__dot"></span>
-              <span class="geo-pill__label"><span class="geo-text-full">JWT RS256 &amp; RBAC</span><span class="geo-text-mob">AUTH</span></span>
-              <span class="geo-pill__tooltip">Shared identity service across products</span>
+              <span class="geo-pill__label"><span class="geo-text-full">LLM · MCP · RAG</span><span class="geo-text-mob">AI</span></span>
+              <span class="geo-pill__tooltip">Ops Copilot: tenant-isolated tool calls, eval-gated releases</span>
             </div>
             <div class="geo-pill geo-pill--tariffs geo-pill--blue">
               <span class="geo-pill__dot"></span>
@@ -281,7 +282,7 @@
           </div>
         </div>
 
-        <div class="hero-metric-strip" aria-label="Key engineering outcomes">
+        <div class="hero-metric-strip" aria-label="Key outcomes">
           <div class="stat-box">
             <span class="stat-box__val">500K+</span>
             <span class="stat-box__lbl">Daily Transactions</span>
@@ -294,8 +295,8 @@
           </div>
           <div class="stat-box">
             <span class="stat-box__val">5&times;</span>
-            <span class="stat-box__lbl">Module Performance</span>
-            <span class="stat-box__sub">Concurrency control · SAP PM</span>
+            <span class="stat-box__lbl">Concurrent Sessions</span>
+            <span class="stat-box__sub">Payments &amp; identity redesign</span>
           </div>
           <div class="stat-box">
             <span class="stat-box__val">10+</span>
@@ -307,598 +308,56 @@
       </div>
     </section>
 
-    <!-- ═══════════════ HIGHLIGHTS MARQUEE ═══════════════ -->
-    <section class="marquee-section" id="highlights" aria-label="Featured systems highlights">
-      <div class="section-container">
-        <div class="section-center-head">
-          <span class="badge-mint">HIGHLIGHTS</span>
-          <h2 class="section-title-editorial">
-            Systems built,
-            <span class="serif-italic-block">
-              <em>shipped and operated</em>
-              <svg class="sketch-underline-mint" viewBox="0 0 340 18" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-                <path d="M4 13C85 4.5 210 3 336 11" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
-              </svg>
-            </span>
-          </h2>
-          <p class="section-subtitle-editorial">
-            Backend services, protocol engines, identity, payments, and infrastructure that I designed, implemented, and kept running in production.
-          </p>
-        </div>
-      </div>
-
-      <div class="marquee-viewport" role="region" aria-label="System highlight cards moving horizontally">
-
-        <!-- Row 1 -->
-        <div class="marquee-track marquee-track--left" id="marquee-track-1">
-          <div class="marquee-content">
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--mint">EVENT-DRIVEN CORE</span>
-                <span class="scroll-card__loc">Elocity · CPMS</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--cpms">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11M4 12h16M4 17h8"/><path d="M15 4l3 3-3 3"/></svg></div>
-                <span class="tech-metric-highlight">500K+ Txns/Day</span>
-              </div>
-              <h3 class="scroll-card__title">Charging Platform Event Backbone</h3>
-              <p class="scroll-card__desc">Kafka-backed services decoupling charger telemetry, session lifecycle, and payment validation from synchronous request paths.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Kafka</span>
-                <span class="tech-pill">NestJS</span>
-                <span class="tech-pill">PostgreSQL</span>
-                <a href="#case-platform-scale" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--coral">DEVICE PROTOCOLS</span>
-                <span class="scroll-card__loc">OCPP 1.6 &amp; 2.0.1</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--ocpp">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5"/><path d="M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v5"/></svg></div>
-                <span class="tech-metric-highlight">Stateful WebSockets</span>
-              </div>
-              <h3 class="scroll-card__title">OCPP Session State Machine</h3>
-              <p class="scroll-card__desc">Connection lifecycle, boot and status handling, reconciliation after mid-session disconnects, and vendor firmware deviations.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">OCPP</span>
-                <span class="tech-pill">WebSocket</span>
-                <a href="#case-ev-interop" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--teal">IDENTITY &amp; TENANCY</span>
-                <span class="scroll-card__loc">Shared AMS</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--roaming">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-                <span class="tech-metric-highlight">Multi-Product</span>
-              </div>
-              <h3 class="scroll-card__title">Account Management Service</h3>
-              <p class="scroll-card__desc">Authentication, JWT (RS256), social OAuth, RBAC, and tenant management shared by the charging and load-management products.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">JWT</span>
-                <span class="tech-pill">RBAC</span>
-                <span class="tech-pill">RLS</span>
-                <a href="#case-identity" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--gold">PAYMENTS &amp; BILLING</span>
-                <span class="scroll-card__loc">Financial Correctness</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--tariffs">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-                <span class="tech-metric-highlight">Idempotent Flows</span>
-              </div>
-              <h3 class="scroll-card__title">Payment, Tariff &amp; Billing Services</h3>
-              <p class="scroll-card__desc">Payment state machines, multi-dimensional tariffs, subscription billing, and revenue-share reporting with exact decimal arithmetic.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">State Machines</span>
-                <span class="tech-pill">PostgreSQL</span>
-                <a href="#case-billing" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--navy">ENTERPRISE SAAS</span>
-                <span class="scroll-card__loc">SAP Labs</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--sap">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg></div>
-                <span class="tech-metric-highlight">115+ Banks</span>
-              </div>
-              <h3 class="scroll-card__title">Multi-Bank Connectivity &amp; PM Module</h3>
-              <p class="scroll-card__desc">Concurrency control that improved SAP PM module performance 5&times;, plus hotfixes and RCAs for a connector serving 115+ banks.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Node.js</span>
-                <span class="tech-pill">SQL</span>
-                <a href="#case-enterprise-sap" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-          </div>
-          <div class="marquee-content" aria-hidden="true">
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--mint">EVENT-DRIVEN CORE</span>
-                <span class="scroll-card__loc">Elocity · CPMS</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--cpms">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11M4 12h16M4 17h8"/><path d="M15 4l3 3-3 3"/></svg></div>
-                <span class="tech-metric-highlight">500K+ Txns/Day</span>
-              </div>
-              <h3 class="scroll-card__title">Charging Platform Event Backbone</h3>
-              <p class="scroll-card__desc">Kafka-backed services decoupling charger telemetry, session lifecycle, and payment validation from synchronous request paths.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Kafka</span>
-                <span class="tech-pill">NestJS</span>
-                <span class="tech-pill">PostgreSQL</span>
-                <a href="#case-platform-scale" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--coral">DEVICE PROTOCOLS</span>
-                <span class="scroll-card__loc">OCPP 1.6 &amp; 2.0.1</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--ocpp">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v5M15 3v5"/><path d="M7 8h10v3a5 5 0 0 1-10 0z"/><path d="M12 16v5"/></svg></div>
-                <span class="tech-metric-highlight">Stateful WebSockets</span>
-              </div>
-              <h3 class="scroll-card__title">OCPP Session State Machine</h3>
-              <p class="scroll-card__desc">Connection lifecycle, boot and status handling, reconciliation after mid-session disconnects, and vendor firmware deviations.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">OCPP</span>
-                <span class="tech-pill">WebSocket</span>
-                <a href="#case-ev-interop" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--teal">IDENTITY &amp; TENANCY</span>
-                <span class="scroll-card__loc">Shared AMS</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--roaming">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-                <span class="tech-metric-highlight">Multi-Product</span>
-              </div>
-              <h3 class="scroll-card__title">Account Management Service</h3>
-              <p class="scroll-card__desc">Authentication, JWT (RS256), social OAuth, RBAC, and tenant management shared by the charging and load-management products.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">JWT</span>
-                <span class="tech-pill">RBAC</span>
-                <span class="tech-pill">RLS</span>
-                <a href="#case-identity" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--gold">PAYMENTS &amp; BILLING</span>
-                <span class="scroll-card__loc">Financial Correctness</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--tariffs">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div>
-                <span class="tech-metric-highlight">Idempotent Flows</span>
-              </div>
-              <h3 class="scroll-card__title">Payment, Tariff &amp; Billing Services</h3>
-              <p class="scroll-card__desc">Payment state machines, multi-dimensional tariffs, subscription billing, and revenue-share reporting with exact decimal arithmetic.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">State Machines</span>
-                <span class="tech-pill">PostgreSQL</span>
-                <a href="#case-billing" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--navy">ENTERPRISE SAAS</span>
-                <span class="scroll-card__loc">SAP Labs</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--sap">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M10 10v8M14 10v8M19 10v8M3 20h18"/></svg></div>
-                <span class="tech-metric-highlight">115+ Banks</span>
-              </div>
-              <h3 class="scroll-card__title">Multi-Bank Connectivity &amp; PM Module</h3>
-              <p class="scroll-card__desc">Concurrency control that improved SAP PM module performance 5&times;, plus hotfixes and RCAs for a connector serving 115+ banks.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Node.js</span>
-                <span class="tech-pill">SQL</span>
-                <a href="#case-enterprise-sap" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-          </div>
-        </div>
-
-        <!-- Row 2 -->
-        <div class="marquee-track marquee-track--right" id="marquee-track-2">
-          <div class="marquee-content">
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--gold">GREENFIELD SYSTEM</span>
-                <span class="scroll-card__loc">EVLM · Utilities</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--energy">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
-                <span class="tech-metric-highlight">~3 Mo to Prod</span>
-              </div>
-              <h3 class="scroll-card__title">Closed-Loop EV Load Management</h3>
-              <p class="scroll-card__desc">Transformer telemetry in, OCPP charging profiles out, with closed-loop verification. Built on reused platform services rather than a rewrite.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Control Loop</span>
-                <span class="tech-pill">OCPP</span>
-                <a href="#case-evlm" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--navy">CLOUD INFRASTRUCTURE</span>
-                <span class="scroll-card__loc">AWS EKS · OCI</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--k8s">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></svg></div>
-                <span class="tech-metric-highlight">99.9% Uptime</span>
-              </div>
-              <h3 class="scroll-card__title">Kubernetes Platform &amp; GitOps</h3>
-              <p class="scroll-card__desc">Horizontally scaled services on EKS, Helm charts, Argo CD delivery, and environment-specific configuration across deployments.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">EKS</span>
-                <span class="tech-pill">Helm</span>
-                <span class="tech-pill">Argo CD</span>
-                <a href="#platform" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--coral">EDGE &amp; NETWORKING</span>
-                <span class="scroll-card__loc">Ingress · TLS</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--perf">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-                <span class="tech-metric-highlight">Defense in Depth</span>
-              </div>
-              <h3 class="scroll-card__title">Ingress, Service Mesh &amp; Edge Security</h3>
-              <p class="scroll-card__desc">Cloudflare DNS/WAF, NLB and Nginx ingress, Istio gateway authentication, TLS and certificate troubleshooting.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Istio</span>
-                <span class="tech-pill">Cloudflare</span>
-                <a href="#platform" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--berry">PLATFORM REVIEW</span>
-                <span class="scroll-card__loc">Architecture Governance</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--pm">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 13l2.5 2.5L16 10"/></svg></div>
-                <span class="tech-metric-highlight">~25 Repos Mapped</span>
-              </div>
-              <h3 class="scroll-card__title">Security &amp; Trust-Boundary Review</h3>
-              <p class="scroll-card__desc">Service inventory, edge vs in-process JWT verification, RLS coverage, and a prioritized platform hardening roadmap.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Threat Model</span>
-                <span class="tech-pill">RLS</span>
-                <a href="#case-identity" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--mint">OBSERVABILITY</span>
-                <span class="scroll-card__loc">On-Call &amp; RCA</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--apm">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 12 7 12 10 5 14 19 17 12 21 12"/></svg></div>
-                <span class="tech-metric-highlight">Faster Resolution</span>
-              </div>
-              <h3 class="scroll-card__title">Monitoring, Alerting &amp; Incident Response</h3>
-              <p class="scroll-card__desc">OpenSearch-based log search, alert thresholds, and root-cause analysis practices that shortened incident resolution.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">OpenSearch</span>
-                <span class="tech-pill">Alerting</span>
-                <a href="#platform" class="scroll-card__link">Details ↗</a>
-              </div>
-            </article>
-
-          </div>
-          <div class="marquee-content" aria-hidden="true">
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--gold">GREENFIELD SYSTEM</span>
-                <span class="scroll-card__loc">EVLM · Utilities</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--energy">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg></div>
-                <span class="tech-metric-highlight">~3 Mo to Prod</span>
-              </div>
-              <h3 class="scroll-card__title">Closed-Loop EV Load Management</h3>
-              <p class="scroll-card__desc">Transformer telemetry in, OCPP charging profiles out, with closed-loop verification. Built on reused platform services rather than a rewrite.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Control Loop</span>
-                <span class="tech-pill">OCPP</span>
-                <a href="#case-evlm" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--navy">CLOUD INFRASTRUCTURE</span>
-                <span class="scroll-card__loc">AWS EKS · OCI</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--k8s">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></svg></div>
-                <span class="tech-metric-highlight">99.9% Uptime</span>
-              </div>
-              <h3 class="scroll-card__title">Kubernetes Platform &amp; GitOps</h3>
-              <p class="scroll-card__desc">Horizontally scaled services on EKS, Helm charts, Argo CD delivery, and environment-specific configuration across deployments.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">EKS</span>
-                <span class="tech-pill">Helm</span>
-                <span class="tech-pill">Argo CD</span>
-                <a href="#platform" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--coral">EDGE &amp; NETWORKING</span>
-                <span class="scroll-card__loc">Ingress · TLS</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--perf">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-                <span class="tech-metric-highlight">Defense in Depth</span>
-              </div>
-              <h3 class="scroll-card__title">Ingress, Service Mesh &amp; Edge Security</h3>
-              <p class="scroll-card__desc">Cloudflare DNS/WAF, NLB and Nginx ingress, Istio gateway authentication, TLS and certificate troubleshooting.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Istio</span>
-                <span class="tech-pill">Cloudflare</span>
-                <a href="#platform" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--berry">PLATFORM REVIEW</span>
-                <span class="scroll-card__loc">Architecture Governance</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--pm">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9z"/><path d="M7 5H5v16h14V5h-2"/><path d="M8 13l2.5 2.5L16 10"/></svg></div>
-                <span class="tech-metric-highlight">~25 Repos Mapped</span>
-              </div>
-              <h3 class="scroll-card__title">Security &amp; Trust-Boundary Review</h3>
-              <p class="scroll-card__desc">Service inventory, edge vs in-process JWT verification, RLS coverage, and a prioritized platform hardening roadmap.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">Threat Model</span>
-                <span class="tech-pill">RLS</span>
-                <a href="#case-identity" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-            <article class="scroll-card">
-              <div class="scroll-card__badge-row">
-                <span class="pill-tag pill-tag--mint">OBSERVABILITY</span>
-                <span class="scroll-card__loc">On-Call &amp; RCA</span>
-              </div>
-              <div class="scroll-card__graphic scroll-card__graphic--apm">
-                <div class="tech-icon-chip"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 12 7 12 10 5 14 19 17 12 21 12"/></svg></div>
-                <span class="tech-metric-highlight">Faster Resolution</span>
-              </div>
-              <h3 class="scroll-card__title">Monitoring, Alerting &amp; Incident Response</h3>
-              <p class="scroll-card__desc">OpenSearch-based log search, alert thresholds, and root-cause analysis practices that shortened incident resolution.</p>
-              <div class="scroll-card__footer">
-                <span class="tech-pill">OpenSearch</span>
-                <span class="tech-pill">Alerting</span>
-                <a href="#platform" class="scroll-card__link" tabindex="-1">Details ↗</a>
-              </div>
-            </article>
-
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════ SYSTEM BREAKDOWNS ═══════════════ -->
+    <!-- ═══════════════ SELECTED WORK ═══════════════ -->
     <section class="section-editorial work-section" id="projects">
       <div class="section-container">
-
         <header class="section-head">
           <div class="section-tag-row">
             <span class="section-index-badge">01</span>
-            <span class="pill-tag pill-tag--coral">SYSTEM BREAKDOWNS</span>
+            <span class="pill-tag pill-tag--coral">SELECTED WORK</span>
           </div>
-          <h2 class="section-heading-editorial">Architecture, Trade-offs &amp; Production Outcomes</h2>
-          <p class="section-desc-editorial">
-            Engineering deep dives: the constraint, the design, the decisions I made and why, and what ran in production.
-          </p>
+          <h2 class="section-heading-editorial">Systems I Designed, Built &amp; Ran</h2>
+          <p class="section-desc-editorial">One line each. Open a card for the problem, the decisions and the outcome.</p>
         </header>
-
         <div class="cases-editorial">
-
-          <!-- 01 · Platform scale -->
-          <article class="case-card case-card--flagship" id="case-platform-scale">
+          <article class="case-card case-card--flagship" id="case-ops-copilot">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
               <div class="case-card__num">01</div>
               <div class="case-card__meta">
-                <div style="display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; flex-wrap: wrap;">
-                  <span class="pill-tag pill-tag--coral" style="font-size: 0.7rem; padding: 0.15rem 0.55rem; font-weight: 700; letter-spacing: 0.04em;">FLAGSHIP SYSTEM</span>
-                  <span class="pill-tag pill-tag--mint" style="font-size: 0.7rem; padding: 0.15rem 0.55rem; font-weight: 700; letter-spacing: 0.04em;">500K+ DAILY TRANSACTIONS</span>
-                </div>
-                <h3 class="case-card__title">Event-Driven, Multi-Tenant EV Charging Platform</h3>
-                <p class="case-card__subheading">Evolving a charge point management system from synchronous request chains to an event-driven microservice architecture on Kubernetes, sustaining 500K+ daily transactions at 99.9% availability.</p>
+                <h3 class="case-card__title">Ops Copilot: Production LLM Assistant on a Multi-Tenant Platform</h3>
+                <p class="case-card__subheading">Natural-language analytics and charger diagnostics for operators, on a stateless MCP server with tenant-isolated tool calls, RAG and eval-gated releases.</p>
                 <div class="case-card__tags">
-                  <span class="case-badge">Distributed Systems</span>
-                  <span class="case-sep">·</span>
-                  <span class="case-corp">Elocity</span>
-                  <span class="case-sep">·</span>
-                  <span class="case-metric">Kafka · Redis · PostgreSQL · EKS</span>
-                </div>
-              </div>
-              <div class="case-card__chevron" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-              </div>
-            </div>
-
-            <div class="case-card__drawer">
-              <div class="case-card__grid">
-
-                <div class="case-box">
-                  <span class="case-box__label">01 · CONTEXT &amp; CONSTRAINTS</span>
-                  <h4 class="case-box__title">Bursty Device Traffic Meets Synchronous Request Chains</h4>
-                  <p>The platform manages chargers, sessions, tariffs, payments, roaming, and fleets for many tenants across multiple deployment environments. Charger telemetry and session events arrive in bursts tied to driver behaviour, and early request paths performed validation, persistence, and payment checks synchronously.</p>
-                  <p style="margin-top: 0.65rem;">Under peak load that coupling produced slow responses on hot endpoints and pressure on database connections — and a slow payment dependency could stall an unrelated charging flow.</p>
-                </div>
-
-                <div class="case-box">
-                  <span class="case-box__label">02 · MY ROLE</span>
-                  <h4 class="case-box__title">Backend &amp; Distributed Systems Lead</h4>
-                  <p>Owned service design and implementation for core backend modules in NestJS and TypeScript: authentication and RBAC, subscription billing, payments, and the event pipelines between charging, telemetry, and payment services. Worked hands-on through query tuning, caching, Kubernetes deployment, and production debugging, and set the code-review and reliability standards other engineers followed.</p>
-                </div>
-
-                <div class="case-box case-box--wide">
-                  <span class="case-box__label">03 · DESIGN DECISIONS &amp; TRADE-OFFS</span>
-                  <h4 class="case-box__title">What Changed, and Why</h4>
-                  <div class="eng-table-wrap">
-                    <table class="eng-decision-table">
-                      <thead>
-                        <tr><th>Decision</th><th>Rationale</th><th>Trade-off accepted</th></tr>
-                      </thead>
-                      <tbody>
-                        <tr><td>Kafka between domains</td><td>Moved telemetry, session lifecycle, and payment state transitions off the synchronous HTTP path so bursts are absorbed by consumers instead of request threads.</td><td>Eventual consistency between services; consumers must be idempotent and handle redelivery.</td></tr>
-                        <tr><td>Redis (Sentinel) on hot reads</td><td>Charger status and session lookups are read far more often than they change; caching them removes repeated database round-trips.</td><td>Cache invalidation on state change; Sentinel failover behaviour has to be tested, not assumed.</td></tr>
-                        <tr><td>Index and query-plan work in PostgreSQL</td><td>Profiled high-traffic endpoints and reworked indexes and queries where plans degraded under volume.</td><td>Write amplification from additional indexes on high-write tables.</td></tr>
-                        <tr><td>Horizontal scaling on EKS</td><td>Stateless services scaled by pod count behind ingress, so capacity follows traffic.</td><td>Stateful WebSocket connections (OCPP) need separate handling from stateless HTTP services.</td></tr>
-                      </tbody>
-                    </table>
-                  </div>
-                </div>
-
-                <div class="case-box case-box--metric">
-                  <span class="case-box__label">04 · PRODUCTION OUTCOME</span>
-                  <div class="outcome-stat-row">
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">500K+</span>
-                      <span class="outcome-stat__text">Daily transactions supported</span>
-                    </div>
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">99.9%</span>
-                      <span class="outcome-stat__text">Platform availability</span>
-                    </div>
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">Multi</span>
-                      <span class="outcome-stat__text">Tenants and deployment environments</span>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="case-box case-box--diagram">
-                  <span class="case-box__label">05 · SYSTEM TOPOLOGY</span>
-                  <span class="diagram-caption">[Simplified representation]</span>
-                  <div class="arch-flow">
-                    <div class="arch-step">
-                      <span class="arch-chip arch-chip--client">Chargers · Web · Mobile</span>
-                      <span class="arch-sub">OCPP WebSocket &amp; REST</span>
-                    </div>
-                    <div class="arch-arrow" aria-hidden="true">→</div>
-                    <div class="arch-step">
-                      <span class="arch-chip arch-chip--gw">Edge &amp; Ingress</span>
-                      <span class="arch-sub">Cloudflare · NLB · Istio</span>
-                    </div>
-                    <div class="arch-arrow" aria-hidden="true">→</div>
-                    <div class="arch-step arch-step--group">
-                      <div class="arch-chip arch-chip--srv">Identity (AMS)</div>
-                      <div class="arch-chip arch-chip--srv">Charging Core</div>
-                      <div class="arch-chip arch-chip--srv">Payments</div>
-                      <div class="arch-chip arch-chip--srv">Tariffs &amp; Billing</div>
-                    </div>
-                    <div class="arch-arrow" aria-hidden="true">→</div>
-                    <div class="arch-step arch-step--data">
-                      <div class="arch-chip arch-chip--db">Kafka</div>
-                      <div class="arch-chip arch-chip--db">Redis Sentinel</div>
-                      <div class="arch-chip arch-chip--db">PostgreSQL</div>
-                      <div class="arch-chip arch-chip--db">OpenSearch</div>
-                    </div>
-                  </div>
-                </div>
-
-                <div class="case-box case-box--wide">
-                  <span class="case-box__label">06 · LESSONS</span>
-                  <ul class="case-check-list">
-                    <li><strong class="text-accent">Asynchrony moves complexity, it does not remove it:</strong> Every queue added needs an idempotency story, a retry policy, and a way to see consumer lag.</li>
-                    <li><strong class="text-accent">Device traffic is not web traffic:</strong> Long-lived charger connections and bursty reconnect storms deserve their own capacity model.</li>
-                    <li><strong class="text-accent">Measure before tuning:</strong> The largest wins came from endpoints identified through profiling, not from the ones that looked expensive in code review.</li>
-                  </ul>
-                </div>
-
-              </div>
-            </div>
-          </article>
-
-          <!-- Ops Copilot -->
-          <article class="case-card" id="case-ops-copilot">
-            <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">02</div>
-              <div class="case-card__meta">
-                <h3 class="case-card__title">Ops Copilot — Production LLM Assistant on a Multi-Tenant Charging Platform</h3>
-                <div class="case-card__tags">
-                  <span class="case-badge">AI Agents · MCP · RAG</span>
+                  <span class="case-badge">AI · LLM Agents</span>
                   <span class="case-sep">·</span>
                   <span class="case-corp">Elocity CPMS</span>
                   <span class="case-sep">·</span>
-                  <span class="case-metric">Eval-Gated Releases</span>
+                  <span class="case-metric">MCP · RAG · Evals</span>
                 </div>
               </div>
               <div class="case-card__chevron" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
               </div>
             </div>
-
             <div class="case-card__drawer">
               <div class="case-card__grid">
                 <div class="case-box">
-                  <span class="case-box__label">CONTEXT &amp; CHALLENGE</span>
-                  <h4 class="case-box__title">Trustworthy Answers Over Multi-Tenant Operational Data</h4>
-                  <p>Operators of Elocity's multi-tenant charge point management system need fast answers about platform analytics and charger issues. An LLM assistant over that data has two hard requirements: it must never cross a tenant boundary, and any number it reports has to be right.</p>
+                  <span class="case-box__label">PROBLEM</span>
+                  <p>Operators needed fast answers from multi-tenant operational data. The assistant could never cross a tenant boundary, and every number it reported had to be right.</p>
                 </div>
-
                 <div class="case-box">
-                  <span class="case-box__label">OWNERSHIP &amp; ROLE</span>
-                  <h4 class="case-box__title">Designed &amp; Delivered End to End</h4>
-                  <p>Designed and delivered Ops Copilot as part of my dual Staff Engineer and Technical Product Manager role: product scope, tool design over existing platform services, identity integration, retrieval, verification and the evaluation gate.</p>
+                  <span class="case-box__label">MY ROLE</span>
+                  <p>Designed and delivered it end to end: scope, tool design over existing platform services, identity, retrieval, verification and the release gate.</p>
                 </div>
-
                 <div class="case-box case-box--wide">
-                  <span class="case-box__label">KEY ARCHITECTURE DECISIONS</span>
-                  <h4 class="case-box__title">Build the AI Layer on Proven Platform Contracts</h4>
+                  <span class="case-box__label">KEY DECISIONS</span>
                   <ul class="case-check-list">
-                    <li><strong class="text-accent">Stateless MCP server on EKS:</strong> platform capabilities are exposed to the model as Model Context Protocol tools from a stateless service, so it scales and deploys like the rest of the platform.</li>
-                    <li><strong class="text-accent">Tenant isolation through existing identity:</strong> every tool call runs under the caller's AMS OAuth identity, so the assistant can only reach the data that tenant already owns.</li>
-                    <li><strong class="text-accent">RAG over runbooks:</strong> diagnostic answers are grounded in the team's own operational runbooks, not in the model's general knowledge.</li>
-                    <li><strong class="text-accent">Numbers are verified, not trusted:</strong> figures in an answer are checked deterministically against source data before they reach the operator.</li>
-                    <li><strong class="text-accent">Evals as a release gate:</strong> an evaluation harness has to pass before a prompt, tool or model change ships.</li>
+                    <li><strong class="text-accent">Stateless MCP server on EKS:</strong> platform capabilities exposed as Model Context Protocol tools; scales and deploys like any other service.</li>
+                    <li><strong class="text-accent">Tenant isolation by identity:</strong> every tool call runs under the caller's AMS OAuth identity.</li>
+                    <li><strong class="text-accent">RAG over runbooks:</strong> diagnostic answers grounded in the team's own operational runbooks.</li>
+                    <li><strong class="text-accent">Verified numbers:</strong> figures checked deterministically against source data before they reach the user.</li>
+                    <li><strong class="text-accent">Evals as a release gate:</strong> no prompt, tool or model change ships without passing the harness.</li>
                   </ul>
                 </div>
-
-
                 <div class="case-box case-box--diagram">
                   <span class="case-box__label">REQUEST PATH</span>
                   <div class="arch-flow arch-flow--evlm">
@@ -928,93 +387,136 @@
                     </div>
                   </div>
                 </div>
-
                 <div class="case-box case-box--metric">
-                  <span class="case-box__label">WHAT IT DELIVERS</span>
-                  <div class="outcome-stat-row">
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">MCP</span>
-                      <span class="outcome-stat__text">Stateless tool server on EKS</span>
-                    </div>
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">OAuth</span>
-                      <span class="outcome-stat__text">Tenant-isolated tool calls</span>
-                    </div>
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">Evals</span>
-                      <span class="outcome-stat__text">Gate every release</span>
-                    </div>
-                  </div>
+                  <span class="case-box__label case-stack-label">STACK</span>
+                  <ul class="cap-pill-list">
+                    <li>LLM tool calling</li><li>MCP</li><li>RAG</li><li>Eval harness</li><li>OAuth</li><li>AWS EKS</li>
+                  </ul>
                 </div>
               </div>
             </div>
           </article>
 
-          <!-- 02 · EVLM -->
-          <article class="case-card" id="case-evlm">
+          <article class="case-card" id="case-platform-scale">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">03</div>
+              <div class="case-card__num">02</div>
               <div class="case-card__meta">
-                <h3 class="case-card__title">EVLM — Greenfield Load-Management System on Shared Platform Foundations</h3>
+                <h3 class="case-card__title">Event-Driven EV Charging Platform at 500K+ Daily Transactions</h3>
+                <p class="case-card__subheading">Took a multi-tenant charge point management system from synchronous request chains to Kafka-backed microservices on Kubernetes, at 99.9% availability.</p>
                 <div class="case-card__tags">
-                  <span class="case-badge">0 &rarr; 1 Architecture</span>
+                  <span class="case-badge">Distributed Systems</span>
                   <span class="case-sep">·</span>
-                  <span class="case-corp">Utility Grid Control</span>
+                  <span class="case-corp">Elocity</span>
                   <span class="case-sep">·</span>
-                  <span class="case-metric">~3 Months to Production</span>
+                  <span class="case-metric">500K+ txns/day</span>
                 </div>
               </div>
               <div class="case-card__chevron" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
               </div>
             </div>
-
             <div class="case-card__drawer">
               <div class="case-card__grid">
                 <div class="case-box">
-                  <span class="case-box__label">CONTEXT &amp; CHALLENGE</span>
-                  <h4 class="case-box__title">Coordinating Physical Chargers Against Transformer Limits</h4>
-                  <p>Utilities need to see transformer loading alongside aggregated EV charging demand and curtail charging before assets exceed thermal limits. That means reconciling high-frequency transformer readings with asynchronous charger telemetry, then issuing control commands to heterogeneous hardware — safely, and with a small team.</p>
+                  <span class="case-box__label">PROBLEM</span>
+                  <p>Bursty charger telemetry and session events were coupled to synchronous validation, persistence and payment calls, so one slow dependency could stall unrelated charging flows.</p>
                 </div>
-
                 <div class="case-box">
-                  <span class="case-box__label">OWNERSHIP &amp; ROLE</span>
-                  <h4 class="case-box__title">Architect &amp; Hands-On Technical Lead</h4>
-                  <p>Led EVLM from scratch to production in roughly three months: service boundaries, Kafka pipelines, OCPP smart-charging profile schemas, data model, deployment on EKS, RBAC, and alert thresholds — while working through state-transition race conditions and charger protocol behaviour during integration.</p>
+                  <span class="case-box__label">MY ROLE</span>
+                  <p>Founding engineer on the platform team and backend lead for the NestJS / TypeScript services: design, code, tuning and operations.</p>
                 </div>
-
                 <div class="case-box case-box--wide">
-                  <span class="case-box__label">KEY ARCHITECTURE DECISION</span>
-                  <h4 class="case-box__title">Reuse Mature Services; Isolate the New Control Path</h4>
+                  <span class="case-box__label">KEY DECISIONS</span>
                   <ul class="case-check-list">
-                    <li><strong class="text-accent">Reused, not rebuilt:</strong> EVLM consumes the existing identity service (AMS) and proven charging-platform capabilities instead of duplicating authentication, tenancy, and charger connectivity.</li>
-                    <li><strong class="text-accent">Separate product boundary:</strong> Load-management logic lives in its own services so a fault in a greenfield control path cannot destabilise the mature charging platform.</li>
-                    <li><strong class="text-accent">Monitoring decoupled from dispatch:</strong> Telemetry ingestion and control dispatch are isolated so asset-protection evaluation stays deterministic when charger communication is slow.</li>
-                    <li><strong class="text-accent">Closed-loop verification:</strong> Every curtailment is dispatched as an OCPP charging profile (SetChargingProfile / ClearChargingProfile) and confirmed against subsequent telemetry rather than assumed.</li>
-                    <li><strong class="text-accent">Simulation before live control:</strong> Synthetic transformer load and mock OCPP exchanges were used to exercise overload, fallback, and error states before touching real hardware. AI coding tools accelerated scaffolding and test generation; design and correctness review stayed human.</li>
+                    <li><strong class="text-accent">Kafka between domains:</strong> telemetry, sessions and payments moved off the HTTP path; idempotent consumers handle redelivery.</li>
+                    <li><strong class="text-accent">Redis Sentinel on hot reads:</strong> charger status and session lookups served from cache, with failover tested.</li>
+                    <li><strong class="text-accent">PostgreSQL tuning:</strong> indexes and query plans reworked on the endpoints profiling flagged.</li>
+                    <li><strong class="text-accent">Horizontal scaling on EKS:</strong> stateless services scale by pod count; OCPP WebSockets handled separately.</li>
                   </ul>
                 </div>
+                <div class="case-box case-box--metric">
+                  <span class="case-box__label">OUTCOME</span>
+                  <div class="outcome-stat-row">
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">500K+</span>
+                      <span class="outcome-stat__text">Daily transactions</span>
+                    </div>
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">99.9%</span>
+                      <span class="outcome-stat__text">Availability</span>
+                    </div>
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">Multi</span>
+                      <span class="outcome-stat__text">Tenants &amp; environments</span>
+                    </div>
+                  </div>
+                  <span class="case-box__label case-stack-label">STACK</span>
+                  <ul class="cap-pill-list">
+                    <li>NestJS</li><li>TypeScript</li><li>Kafka</li><li>Redis Sentinel</li><li>PostgreSQL</li><li>Elasticsearch</li><li>EKS</li><li>Helm</li><li>Argo CD</li><li>Istio</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
 
+          <article class="case-card" id="case-evlm">
+            <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
+              <div class="case-card__num">03</div>
+              <div class="case-card__meta">
+                <h3 class="case-card__title">EVLM: Greenfield Load Management, Scratch to Production in ~3 Months</h3>
+                <p class="case-card__subheading">Utility demand-response product: transformer telemetry in, OCPP charging profiles out, built on reused platform services with AI-assisted development.</p>
+                <div class="case-card__tags">
+                  <span class="case-badge">0 → 1 Architecture</span>
+                  <span class="case-sep">·</span>
+                  <span class="case-corp">Utilities</span>
+                  <span class="case-sep">·</span>
+                  <span class="case-metric">~3 months</span>
+                </div>
+              </div>
+              <div class="case-card__chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <div class="case-card__drawer">
+              <div class="case-card__grid">
+                <div class="case-box">
+                  <span class="case-box__label">PROBLEM</span>
+                  <p>Utilities must curtail EV charging before transformers exceed their limits, reconciling transformer readings with asynchronous telemetry from many charger vendors.</p>
+                </div>
+                <div class="case-box">
+                  <span class="case-box__label">MY ROLE</span>
+                  <p>Architect and hands-on technical lead: service boundaries, Kafka pipelines, OCPP profile schemas, data model, EKS deployment and alerting.</p>
+                </div>
+                <div class="case-box case-box--wide">
+                  <span class="case-box__label">KEY DECISIONS</span>
+                  <ul class="case-check-list">
+                    <li><strong class="text-accent">Reuse, don't rebuild:</strong> consumes the existing AMS identity and charging-platform services.</li>
+                    <li><strong class="text-accent">Isolated control path:</strong> a fault in the new product cannot destabilize the mature platform.</li>
+                    <li><strong class="text-accent">Closed-loop control:</strong> each curtailment is an OCPP SetChargingProfile, confirmed against later telemetry.</li>
+                    <li><strong class="text-accent">Simulate before live control:</strong> synthetic transformer load and mock OCPP exchanges exercised failure states.</li>
+                    <li><strong class="text-accent">AI-assisted delivery:</strong> Claude and Cursor for scaffolding, tests and simulation; design review stayed human.</li>
+                  </ul>
+                </div>
                 <div class="case-box case-box--diagram">
                   <span class="case-box__label">CONTROL LOOP</span>
                   <div class="arch-flow arch-flow--evlm">
                     <div class="arch-step">
                       <span class="arch-chip arch-chip--client">1. Transformer Telemetry</span>
-                      <span class="arch-sub">Load vs rated thresholds</span>
+                      <span class="arch-sub">Load vs rated limits</span>
                     </div>
                     <div class="arch-arrow" aria-hidden="true">→</div>
                     <div class="arch-step">
-                      <span class="arch-chip arch-chip--gw">2. Evaluate &amp; Forecast</span>
-                      <span class="arch-sub">Deficit (kW) computation</span>
+                      <span class="arch-chip arch-chip--gw">2. Evaluate</span>
+                      <span class="arch-sub">Deficit (kW)</span>
                     </div>
                     <div class="arch-arrow" aria-hidden="true">→</div>
-                    <div class="arch-step arch-step--group">
-                      <div class="arch-chip arch-chip--srv">3. Allocate</div>
+                    <div class="arch-step">
+                      <span class="arch-chip arch-chip--srv">3. Allocate</span>
                       <span class="arch-sub">Per-charger power limits</span>
                     </div>
                     <div class="arch-arrow" aria-hidden="true">→</div>
-                    <div class="arch-step arch-step--data">
-                      <div class="arch-chip arch-chip--db">4. Dispatch</div>
+                    <div class="arch-step">
+                      <span class="arch-chip arch-chip--db">4. Dispatch</span>
                       <span class="arch-sub">OCPP charging profiles</span>
                     </div>
                     <div class="arch-arrow" aria-hidden="true">→</div>
@@ -1024,17 +526,12 @@
                     </div>
                   </div>
                 </div>
-
                 <div class="case-box case-box--metric">
                   <span class="case-box__label">OUTCOME</span>
                   <div class="outcome-stat-row">
                     <div class="outcome-stat">
                       <span class="outcome-stat__num">~3 Mo</span>
                       <span class="outcome-stat__text">Scratch to production</span>
-                    </div>
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">Shared</span>
-                      <span class="outcome-stat__text">Identity &amp; platform services reused</span>
                     </div>
                     <div class="outcome-stat">
                       <span class="outcome-stat__num">Live</span>
@@ -1046,50 +543,102 @@
             </div>
           </article>
 
-          <!-- 03 · Identity & security -->
-          <article class="case-card" id="case-identity">
+          <article class="case-card" id="case-payments-identity">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
               <div class="case-card__num">04</div>
               <div class="case-card__meta">
-                <h3 class="case-card__title">Multi-Tenant Identity, Trust Boundaries &amp; Platform Security Review</h3>
+                <h3 class="case-card__title">Payments, Billing &amp; Identity Redesign: 5&times; Concurrent Sessions</h3>
+                <p class="case-card__subheading">Led the payments and user-management redesign that enabled 5&times; more concurrent sessions; built billing engines, tariffs and shared AMS identity.</p>
                 <div class="case-card__tags">
-                  <span class="case-badge">Security Architecture</span>
+                  <span class="case-badge">Financial Systems</span>
                   <span class="case-sep">·</span>
-                  <span class="case-corp">Shared AMS</span>
+                  <span class="case-corp">Elocity</span>
                   <span class="case-sep">·</span>
-                  <span class="case-metric">JWT · RBAC · PostgreSQL RLS</span>
+                  <span class="case-metric">5&times; sessions</span>
                 </div>
               </div>
               <div class="case-card__chevron" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
               </div>
             </div>
-
             <div class="case-card__drawer">
               <div class="case-card__grid">
                 <div class="case-box">
-                  <span class="case-box__label">CONTEXT &amp; CHALLENGE</span>
-                  <h4 class="case-box__title">One Identity Service, Many Products and Tenants</h4>
-                  <p>The Account Management Service handles authentication, JWT issuance, social OAuth, RBAC, and tenant management for both the charging platform and EVLM. As services multiplied, how each one verified identity and enforced tenant isolation had drifted.</p>
+                  <span class="case-box__label">PROBLEM</span>
+                  <p>Session prices combine kWh, time-of-use, idle and load-based dimensions with operator and host revenue splits, over networks where webhooks retry and chargers drop offline.</p>
                 </div>
-
                 <div class="case-box">
-                  <span class="case-box__label">OWNERSHIP &amp; ROLE</span>
-                  <h4 class="case-box__title">Built Core Auth; Led the Platform Review</h4>
-                  <p>Built authentication and RBAC modules as a senior engineer, then inventoried roughly 25 repositories and Helm releases to map service ownership, trust boundaries, and documentation gaps, producing a prioritised hardening roadmap.</p>
+                  <span class="case-box__label">MY ROLE</span>
+                  <p>Built authentication, RBAC and subscription billing as a senior engineer, then led the payments and user-management redesign.</p>
                 </div>
-
                 <div class="case-box case-box--wide">
-                  <span class="case-box__label">FINDINGS &amp; RECOMMENDATIONS</span>
+                  <span class="case-box__label">KEY DECISIONS</span>
                   <ul class="case-check-list">
-                    <li><strong class="text-accent">Divergent token verification:</strong> Some services delegated RS256 signature checks to the Istio ingress gateway and trusted a forwarded <code>x-jwt-payload</code> header; EVLM verified tokens in-process. Recommended a single documented model and header-spoofing protections for in-mesh traffic.</li>
-                    <li><strong class="text-accent">Tenant isolation coverage:</strong> PostgreSQL row-level security policies existed, but many services relied on application-level <code>tenant_id</code> filtering instead. Recommended an RLS coverage assessment and consistent enforcement.</li>
-                    <li><strong class="text-accent">Operational gaps:</strong> Helm-declared services without matching repositories, no centralised OpenAPI specifications, and no backup and disaster-recovery runbook — each turned into a roadmap item with an owner.</li>
+                    <li><strong class="text-accent">Explicit state machines:</strong> payment and session states resolve retries and late events deterministically.</li>
+                    <li><strong class="text-accent">Idempotency at the edges:</strong> idempotency keys and idempotent consumers make redelivery safe.</li>
+                    <li><strong class="text-accent">Exact arithmetic:</strong> fixed-precision decimals for tariffs and revenue splits.</li>
+                    <li><strong class="text-accent">One identity service:</strong> JWT (RS256), social OAuth, RBAC and tenancy shared by every product.</li>
                   </ul>
                 </div>
-
                 <div class="case-box case-box--metric">
-                  <span class="case-box__label">OUTPUT</span>
+                  <span class="case-box__label">OUTCOME</span>
+                  <div class="outcome-stat-row">
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">5&times;</span>
+                      <span class="outcome-stat__text">Concurrent sessions</span>
+                    </div>
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">1</span>
+                      <span class="outcome-stat__text">Shared identity service</span>
+                    </div>
+                  </div>
+                  <span class="case-box__label case-stack-label">STACK</span>
+                  <ul class="cap-pill-list">
+                    <li>State machines</li><li>Idempotency</li><li>PostgreSQL</li><li>Kafka</li><li>JWT RS256</li><li>OAuth</li><li>RBAC</li><li>Row-level security</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="case-card" id="case-security-review">
+            <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
+              <div class="case-card__num">05</div>
+              <div class="case-card__meta">
+                <h3 class="case-card__title">Platform Security &amp; Trust-Boundary Review</h3>
+                <p class="case-card__subheading">Inventoried about 25 repositories and Helm releases, mapped trust boundaries and tenant isolation, and set an 8-item hardening roadmap.</p>
+                <div class="case-card__tags">
+                  <span class="case-badge">Architecture Governance</span>
+                  <span class="case-sep">·</span>
+                  <span class="case-corp">Elocity</span>
+                  <span class="case-sep">·</span>
+                  <span class="case-metric">~25 repos</span>
+                </div>
+              </div>
+              <div class="case-card__chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+            <div class="case-card__drawer">
+              <div class="case-card__grid">
+                <div class="case-box">
+                  <span class="case-box__label">PROBLEM</span>
+                  <p>As services multiplied, the way each one verified identity and enforced tenant isolation had drifted apart.</p>
+                </div>
+                <div class="case-box">
+                  <span class="case-box__label">MY ROLE</span>
+                  <p>Led the review: service inventory, ownership and trust-boundary mapping, and a prioritized roadmap with owners.</p>
+                </div>
+                <div class="case-box case-box--wide">
+                  <span class="case-box__label">KEY DECISIONS</span>
+                  <ul class="case-check-list">
+                    <li><strong class="text-accent">One token-verification model:</strong> a single documented approach across the Istio edge and in-service checks.</li>
+                    <li><strong class="text-accent">Tenant isolation coverage:</strong> assessment of PostgreSQL row-level security against application-level filtering.</li>
+                    <li><strong class="text-accent">Operational gaps closed:</strong> OpenAPI specifications, service ownership and disaster-recovery runbooks added to the roadmap.</li>
+                  </ul>
+                </div>
+                <div class="case-box case-box--metric">
+                  <span class="case-box__label">OUTCOME</span>
                   <div class="outcome-stat-row">
                     <div class="outcome-stat">
                       <span class="outcome-stat__num">~25</span>
@@ -1097,7 +646,7 @@
                     </div>
                     <div class="outcome-stat">
                       <span class="outcome-stat__num">8</span>
-                      <span class="outcome-stat__text">Prioritised hardening items</span>
+                      <span class="outcome-stat__text">Hardening items</span>
                     </div>
                   </div>
                 </div>
@@ -1105,399 +654,169 @@
             </div>
           </article>
 
-          <!-- 04 · Payments & billing -->
-          <article class="case-card" id="case-billing">
-            <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">05</div>
-              <div class="case-card__meta">
-                <h3 class="case-card__title">Payment State Machines, Tariffs &amp; Revenue-Share Billing</h3>
-                <div class="case-card__tags">
-                  <span class="case-badge">Financial Systems</span>
-                  <span class="case-sep">·</span>
-                  <span class="case-corp">Elocity</span>
-                  <span class="case-sep">·</span>
-                  <span class="case-metric">Correctness Over Convenience</span>
-                </div>
-              </div>
-              <div class="case-card__chevron" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-              </div>
-            </div>
-
-            <div class="case-card__drawer">
-              <div class="case-card__grid">
-                <div class="case-box">
-                  <span class="case-box__label">CONTEXT &amp; CHALLENGE</span>
-                  <h4 class="case-box__title">Money Moves Through Unreliable Networks</h4>
-                  <p>A charging session's price can combine energy (kWh), time-of-use rates, idle fees, and load-based dimensions, and the resulting revenue is split between operators and site hosts. Charger connectivity drops, webhooks retry, and payments must never be double-captured or silently lost.</p>
-                </div>
-
-                <div class="case-box">
-                  <span class="case-box__label">OWNERSHIP &amp; ROLE</span>
-                  <h4 class="case-box__title">Designed and Built the Billing Path</h4>
-                  <p>Built subscription billing and payment modules, and later led the redesign of payments and user management that enabled a 5&times; increase in concurrent sessions.</p>
-                </div>
-
-                <div class="case-box case-box--wide">
-                  <span class="case-box__label">ENGINEERING HIGHLIGHTS</span>
-                  <ul class="case-check-list">
-                    <li><strong class="text-accent">Explicit state machines:</strong> Payment and session states with defined transitions, so retries and late events resolve deterministically instead of overwriting each other.</li>
-                    <li><strong class="text-accent">Idempotency at the boundaries:</strong> Idempotency keys on payment operations and idempotent Kafka consumers so redelivery is safe.</li>
-                    <li><strong class="text-accent">Exact arithmetic:</strong> Integer and fixed-precision decimal maths for tariffs and revenue splits — no floating-point drift.</li>
-                    <li><strong class="text-accent">Reporting as a product:</strong> Revenue-share PDF exports and scheduled report subscriptions generated from the same ledger the billing engine writes.</li>
-                  </ul>
-                </div>
-
-                <div class="case-box case-box--metric">
-                  <span class="case-box__label">OUTCOME</span>
-                  <div class="outcome-stat-row">
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">5&times;</span>
-                      <span class="outcome-stat__text">Concurrent sessions after payments &amp; user-management redesign</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- 05 · Protocols -->
           <article class="case-card" id="case-ev-interop">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
               <div class="case-card__num">06</div>
               <div class="case-card__meta">
                 <h3 class="case-card__title">Device Protocol Engine: OCPP 1.6 / 2.0.1 &amp; OCPI Roaming</h3>
+                <p class="case-card__subheading">Stateful WebSocket protocol layer that isolates core charging logic from charger vendor and firmware differences.</p>
                 <div class="case-card__tags">
                   <span class="case-badge">IoT &amp; Protocols</span>
                   <span class="case-sep">·</span>
-                  <span class="case-corp">Hardware Interoperability</span>
+                  <span class="case-corp">Elocity</span>
                   <span class="case-sep">·</span>
-                  <span class="case-metric">Stateful Connections</span>
+                  <span class="case-metric">OCPP · OCPI</span>
                 </div>
               </div>
               <div class="case-card__chevron" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
               </div>
             </div>
-
             <div class="case-card__drawer">
               <div class="case-card__grid">
                 <div class="case-box">
-                  <span class="case-box__label">CONTEXT &amp; CHALLENGE</span>
-                  <h4 class="case-box__title">Physical Hardware Does Not Follow the Spec</h4>
-                  <p>Chargers from multiple manufacturers, on different firmware versions, connect over long-lived WebSockets. Payloads deviate from the specification, connections drop mid-session, and devices reconnect with stale state.</p>
+                  <span class="case-box__label">PROBLEM</span>
+                  <p>Chargers from many manufacturers deviate from the specification, drop connections mid-session and reconnect with stale state.</p>
                 </div>
-
                 <div class="case-box">
-                  <span class="case-box__label">OWNERSHIP &amp; ROLE</span>
-                  <h4 class="case-box__title">Protocol Design &amp; Integration</h4>
-                  <p>Designed adapter boundaries that isolate core charging logic from vendor quirks, and worked through integration testing with physical chargers and an OCPP simulator.</p>
+                  <span class="case-box__label">MY ROLE</span>
+                  <p>Designed the adapter boundaries and worked through integration testing on physical chargers and an OCPP simulator.</p>
                 </div>
-
                 <div class="case-box case-box--wide">
-                  <span class="case-box__label">ENGINEERING HIGHLIGHTS</span>
+                  <span class="case-box__label">KEY DECISIONS</span>
                   <ul class="case-check-list">
-                    <li><strong class="text-accent">Fault-tolerant session state machine:</strong> Reconciliation on reconnect so an offline event mid-charge resolves to a correct session and billing state.</li>
-                    <li><strong class="text-accent">Version translation:</strong> A message-translation layer between OCPP 1.6J and 2.0.1 so the core works with one internal model, including smart-charging profiles.</li>
-                    <li><strong class="text-accent">Security profiles:</strong> OCPP 1.6 security-profile behaviour, TLS, and certificate handling at the connection edge.</li>
-                    <li><strong class="text-accent">OCPI roaming:</strong> Token authorisation, session push, and CDR exchange with external e-mobility service providers.</li>
+                    <li><strong class="text-accent">Fault-tolerant session state machine:</strong> reconciliation on reconnect keeps session and billing state correct.</li>
+                    <li><strong class="text-accent">Version translation:</strong> one internal model across OCPP 1.6J and 2.0.1, including smart-charging profiles.</li>
+                    <li><strong class="text-accent">OCPI roaming:</strong> tokens, sessions and CDRs exchanged with partner e-mobility service providers.</li>
                   </ul>
                 </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- 06 · SAP -->
-          <article class="case-card" id="case-enterprise-sap">
-            <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">07</div>
-              <div class="case-card__meta">
-                <h3 class="case-card__title">Enterprise Concurrency &amp; Banking Connector Reliability at SAP Labs</h3>
-                <div class="case-card__tags">
-                  <span class="case-badge">Enterprise SaaS</span>
-                  <span class="case-sep">·</span>
-                  <span class="case-corp">SAP Labs</span>
-                  <span class="case-sep">·</span>
-                  <span class="case-metric">5&times; Module Performance</span>
-                </div>
-              </div>
-              <div class="case-card__chevron" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-              </div>
-            </div>
-
-            <div class="case-card__drawer">
-              <div class="case-card__grid">
-                <div class="case-box">
-                  <span class="case-box__label">CONTEXT &amp; CHALLENGE</span>
-                  <h4 class="case-box__title">Correctness Under Concurrency for Financial Customers</h4>
-                  <p>Enterprise insurance and banking customers relied on SAP applications where concurrent edits and batch processing had to remain correct, and on Multi-Bank Connectivity to exchange data with 115+ banks.</p>
-                </div>
-
-                <div class="case-box">
-                  <span class="case-box__label">OWNERSHIP &amp; ROLE</span>
-                  <h4 class="case-box__title">Software Developer</h4>
-                  <p>Built and optimised features with JavaScript, Node.js, and SQL; owned production hotfixes and root-cause analyses for the connector; delivered across four customer implementations, including on-site with a Belgium-based credit insurer.</p>
-                </div>
-
-                <div class="case-box case-box--wide">
-                  <span class="case-box__label">KEY ACHIEVEMENTS</span>
-                  <ul class="case-check-list">
-                    <li><strong class="text-accent">Concurrency control:</strong> Implemented concurrency control and multilingual support in the SAP PM module, improving its performance 5&times;.</li>
-                    <li><strong class="text-accent">Connector reliability:</strong> Production hotfixes and RCAs for Multi Bank Connectivity across 115+ connected banks.</li>
-                    <li><strong class="text-accent">Recognition:</strong> SAP Catalyst Award (2020).</li>
-                  </ul>
-                </div>
-
                 <div class="case-box case-box--metric">
-                  <span class="case-box__label">OUTCOME</span>
-                  <div class="outcome-stat-row">
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">5&times;</span>
-                      <span class="outcome-stat__text">PM module performance</span>
-                    </div>
-                    <div class="outcome-stat">
-                      <span class="outcome-stat__num">115+</span>
-                      <span class="outcome-stat__text">Banks on the connector</span>
-                    </div>
-                  </div>
+                  <span class="case-box__label case-stack-label">STACK</span>
+                  <ul class="cap-pill-list">
+                    <li>OCPP 1.6J</li><li>OCPP 2.0.1</li><li>OCPI</li><li>WebSockets</li><li>Smart charging</li>
+                  </ul>
                 </div>
               </div>
             </div>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- ═══════════════ ENGINEERING PRINCIPLES ═══════════════ -->
-    <section class="section-editorial approach-section" id="approach">
-      <div class="section-container">
-        <header class="section-head">
-          <div class="section-tag-row">
-            <span class="section-index-badge">02</span>
-            <span class="pill-tag pill-tag--mint">ENGINEERING PRINCIPLES</span>
-          </div>
-          <h2 class="section-heading-editorial">How I Design &amp; Ship Systems</h2>
-          <p class="section-desc-editorial">
-            The working method behind the systems above — from first measurement to the on-call rotation.
-          </p>
-        </header>
-
-        <div class="approach-grid-editorial">
-          <div class="approach-card">
-            <div class="approach-card__num">01</div>
-            <span class="pill-tag pill-tag--mint">MEASURE</span>
-            <h3 class="approach-card__title">Start From Production Data</h3>
-            <p class="approach-card__desc">Profiles, query plans, consumer lag, and error logs decide where effort goes — not intuition about which code looks slow.</p>
-          </div>
-          <div class="approach-card">
-            <div class="approach-card__num">02</div>
-            <span class="pill-tag pill-tag--gold">MODEL</span>
-            <h3 class="approach-card__title">Estimate Capacity &amp; Failure Modes</h3>
-            <p class="approach-card__desc">Back-of-the-envelope throughput, storage, and connection estimates, plus an explicit list of what happens when each dependency is slow or down.</p>
-          </div>
-          <div class="approach-card">
-            <div class="approach-card__num">03</div>
-            <span class="pill-tag pill-tag--coral">CONTRACT</span>
-            <h3 class="approach-card__title">Define Interfaces First</h3>
-            <p class="approach-card__desc">API schemas, event payloads, state transitions, and data ownership agreed before implementation, so teams can build in parallel.</p>
-          </div>
-          <div class="approach-card">
-            <div class="approach-card__num">04</div>
-            <span class="pill-tag pill-tag--navy">SHIP</span>
-            <h3 class="approach-card__title">Deliver Incrementally &amp; Reversibly</h3>
-            <p class="approach-card__desc">Small changes through GitOps pipelines, backward-compatible schemas, and rollouts that can be undone without a data migration.</p>
-          </div>
-          <div class="approach-card">
-            <div class="approach-card__num">05</div>
-            <span class="pill-tag pill-tag--berry">OPERATE</span>
-            <h3 class="approach-card__title">Own It in Production</h3>
-            <p class="approach-card__desc">Dashboards, alerts, and runbooks ship with the feature. Incidents end with a blameless RCA and a tracked fix, not just a restart.</p>
-          </div>
-          <div class="approach-card">
-            <div class="approach-card__num">06</div>
-            <span class="pill-tag pill-tag--mint">EMBED</span>
-            <h3 class="approach-card__title">Work Where the Customer Is</h3>
-            <p class="approach-card__desc">Requirements come from the people running the system: utilities, charge point operators and enterprise B2B customers at Elocity, and four client implementations at SAP Labs, including onsite delivery in Belgium. I turn their constraints into specs and ship on their stack.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════ PLATFORM & RELIABILITY ═══════════════ -->
-    <section class="section-editorial ev-domain-section" id="platform">
-      <div class="section-container">
-        <header class="section-head">
-          <div class="section-tag-row">
-            <span class="section-index-badge">03</span>
-            <span class="pill-tag pill-tag--teal">PLATFORM ENGINEERING</span>
-          </div>
-          <h2 class="section-heading-editorial">Platform, Infrastructure &amp; Reliability</h2>
-          <p class="section-desc-editorial">
-            The layers underneath the product services — where most production incidents actually originate.
-          </p>
-        </header>
-
-        <div class="ev-grid-editorial">
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11M4 12h16M4 17h8"/><path d="M15 4l3 3-3 3"/></svg></div>
-            <span class="pill-tag pill-tag--mint">EVENT STREAMING</span>
-            <h3 class="domain-card__title">Asynchronous Workflows</h3>
-            <p class="domain-card__desc">Kafka (KafkaJS) topics between charging, telemetry, payment, and notification services; idempotent consumers and redelivery-safe handlers.</p>
-          </div>
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
-            <span class="pill-tag pill-tag--gold">DATA LAYER</span>
-            <h3 class="domain-card__title">PostgreSQL, Redis &amp; OpenSearch</h3>
-            <p class="domain-card__desc">Index and query-plan tuning, TypeORM data models, Redis Sentinel for HA caching, and OpenSearch mappings and pagination for search and logs.</p>
-          </div>
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><circle cx="12" cy="12" r="3"/></svg></div>
-            <span class="pill-tag pill-tag--navy">ORCHESTRATION</span>
-            <h3 class="domain-card__title">Kubernetes &amp; GitOps</h3>
-            <p class="domain-card__desc">AWS EKS and OCI, Helm charts, Argo CD sync and access issues, horizontal pod autoscaling limits, and multi-environment configuration.</p>
-          </div>
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div>
-            <span class="pill-tag pill-tag--coral">EDGE &amp; NETWORK</span>
-            <h3 class="domain-card__title">Ingress, TLS &amp; WAF</h3>
-            <p class="domain-card__desc">Cloudflare DNS/CDN/WAF, Route 53, CloudFront and ACM, NLB vs ALB trade-offs, client-IP preservation, Nginx ingress, and mTLS termination.</p>
-          </div>
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
-            <span class="pill-tag pill-tag--teal">SECURITY</span>
-            <h3 class="domain-card__title">Identity &amp; Tenant Isolation</h3>
-            <p class="domain-card__desc">RS256 JWTs, gateway vs in-process verification, Istio ingress authentication, RBAC, PostgreSQL RLS, and Firebase App Check for client apps.</p>
-          </div>
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><polyline points="3 12 7 12 10 5 14 19 17 12 21 12"/></svg></div>
-            <span class="pill-tag pill-tag--berry">RELIABILITY</span>
-            <h3 class="domain-card__title">Observability &amp; Incident Response</h3>
-            <p class="domain-card__desc">Log search and alerting, production debugging across DNS, TLS, and messaging failures, root-cause analysis, and disaster-recovery planning.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══════════════ STACK ═══════════════ -->
+    <!-- ═══════════════ EXPERTISE ═══════════════ -->
     <section class="section-editorial capabilities-section" id="capabilities">
       <div class="section-container">
         <header class="section-head">
           <div class="section-tag-row">
-            <span class="section-index-badge">04</span>
-            <span class="pill-tag pill-tag--gold">STACK</span>
+            <span class="section-index-badge">02</span>
+            <span class="pill-tag pill-tag--gold">EXPERTISE</span>
           </div>
-          <h2 class="section-heading-editorial">Technical Stack &amp; Leadership</h2>
-          <p class="section-desc-editorial">
-            Tools I have used in production, and the technical leadership work that sits around them.
-          </p>
+          <h2 class="section-heading-editorial">Expertise &amp; Stack</h2>
+          <p class="section-desc-editorial">Used in production, not just studied.</p>
         </header>
-
         <div class="cap-grid-editorial">
+          <div class="cap-card cap-card--full">
+            <div class="cap-card__header">
+              <span class="cap-card__mark">◎</span>
+              <h3 class="cap-card__title">AI &amp; LLM Systems</h3>
+            </div>
+            <ul class="cap-pill-list">
+              <li><span class="kw-pill">LLM Assistants</span></li>
+              <li><span class="kw-pill">MCP Servers</span></li>
+              <li><span class="kw-pill">LLM Tool Calling</span></li>
+              <li><span class="kw-pill">RAG</span></li>
+              <li><span class="kw-pill">Evaluation Harness</span></li>
+              <li>AI Agents</li>
+              <li>Prompt Caching</li>
+              <li>SSE Streaming</li>
+              <li>Conversational Analytics</li>
+              <li>Output Verification</li>
+              <li>AI-Assisted Development (Claude, Cursor)</li>
+            </ul>
+          </div>
+
           <div class="cap-card">
             <div class="cap-card__header">
               <span class="cap-card__mark">▣</span>
-              <h3 class="cap-card__title">Languages &amp; Backend</h3>
+              <h3 class="cap-card__title">Backend &amp; Distributed Systems</h3>
             </div>
             <ul class="cap-pill-list">
               <li><span class="kw-pill">TypeScript &amp; Node.js</span></li>
               <li><span class="kw-pill">NestJS Microservices</span></li>
-              <li><span class="kw-pill">REST API Design</span></li>
-              <li>JavaScript</li>
+              <li><span class="kw-pill">Event-Driven Architecture</span></li>
               <li>Python</li>
-              <li>SQL</li>
-              <li>Event-Driven Architecture</li>
+              <li>Java</li>
+              <li>REST APIs</li>
               <li>Concurrency Control</li>
+              <li>Idempotency</li>
             </ul>
           </div>
 
           <div class="cap-card">
             <div class="cap-card__header">
               <span class="cap-card__mark">◈</span>
-              <h3 class="cap-card__title">Data &amp; Messaging</h3>
+              <h3 class="cap-card__title">Data &amp; Streaming</h3>
             </div>
             <ul class="cap-pill-list">
-              <li><span class="kw-pill">PostgreSQL &amp; TypeORM</span></li>
-              <li><span class="kw-pill">Apache Kafka (KafkaJS)</span></li>
+              <li><span class="kw-pill">PostgreSQL</span></li>
+              <li><span class="kw-pill">Apache Kafka</span></li>
               <li><span class="kw-pill">Redis Sentinel</span></li>
               <li>Elasticsearch / OpenSearch</li>
-              <li>AWS SNS</li>
-              <li>Indexing &amp; Query Plans</li>
+              <li>TypeORM</li>
               <li>Row-Level Security</li>
-              <li>Firestore</li>
+              <li>AWS SNS</li>
             </ul>
           </div>
 
           <div class="cap-card">
             <div class="cap-card__header">
               <span class="cap-card__mark">☸</span>
-              <h3 class="cap-card__title">Cloud &amp; Infrastructure</h3>
+              <h3 class="cap-card__title">Cloud &amp; DevOps</h3>
             </div>
             <ul class="cap-pill-list">
-              <li><span class="kw-pill">AWS (EKS, S3, Route 53, CloudFront, ACM)</span></li>
-              <li><span class="kw-pill">Kubernetes, Helm &amp; Argo CD</span></li>
-              <li><span class="kw-pill">Istio &amp; Nginx Ingress</span></li>
-              <li>Oracle Cloud Infrastructure</li>
+              <li><span class="kw-pill">AWS (EKS, S3, Route 53, CloudFront)</span></li>
+              <li><span class="kw-pill">Kubernetes &amp; Helm</span></li>
+              <li><span class="kw-pill">Argo CD GitOps</span></li>
+              <li>Istio</li>
+              <li>Nginx Ingress</li>
+              <li>Cloudflare WAF / CDN</li>
               <li>Docker</li>
-              <li>Cloudflare DNS, CDN &amp; WAF</li>
-              <li>CI/CD Pipelines</li>
-              <li>Firebase Hosting</li>
+              <li>GitLab CI/CD</li>
+              <li>Sentry</li>
             </ul>
           </div>
 
           <div class="cap-card">
             <div class="cap-card__header">
               <span class="cap-card__mark">⌁</span>
-              <h3 class="cap-card__title">Protocols &amp; Domain</h3>
+              <h3 class="cap-card__title">EV &amp; Energy Domain</h3>
             </div>
             <ul class="cap-pill-list">
               <li><span class="kw-pill">OCPP 1.6J &amp; 2.0.1</span></li>
               <li><span class="kw-pill">OCPI Roaming</span></li>
-              <li><span class="kw-pill">Payments &amp; Billing</span></li>
-              <li>Smart Charging Profiles</li>
+              <li><span class="kw-pill">CPMS</span></li>
+              <li>Load Management &amp; Demand Response</li>
+              <li>Smart Charging</li>
               <li>Tariff Engines</li>
-              <li>Banking Connectivity</li>
-              <li>JWT, OAuth &amp; RBAC</li>
-              <li>TLS &amp; mTLS</li>
+              <li>Payments &amp; Billing</li>
+              <li>Fleet Management</li>
             </ul>
-          </div>
-
-          <div class="cap-card cap-card--full">
-            <div class="cap-card__header">
-              <span class="cap-card__mark">◎</span>
-              <h3 class="cap-card__title">AI &amp; LLM Engineering</h3>
-            </div>
-            <ul class="cap-pill-list">
-              <li><span class="kw-pill">MCP Servers &amp; LLM Tool Calling</span></li>
-              <li><span class="kw-pill">RAG (Retrieval-Augmented Generation)</span></li>
-              <li><span class="kw-pill">Evaluation Harness &amp; Release Gates</span></li>
-              <li><span class="kw-pill">AI Agent Integrations</span></li>
-              <li>Tenant-Isolated Tool Calls (OAuth)</li>
-              <li>Deterministic Output Verification</li>
-              <li>Prompt Caching</li>
-              <li>SSE Streaming</li>
-              <li>Conversational Analytics</li>
-            </ul>
-            <p class="cap-footnote">Applied in production on Ops Copilot, an LLM operations assistant for Elocity's multi-tenant charge point management system.</p>
           </div>
 
           <div class="cap-card cap-card--full">
             <div class="cap-card__header">
               <span class="cap-card__mark">✦</span>
-              <h3 class="cap-card__title">Technical Leadership &amp; Product Sense</h3>
+              <h3 class="cap-card__title">Leadership</h3>
             </div>
             <ul class="cap-pill-list">
-              <li><span class="kw-pill">Architecture Reviews &amp; Governance</span></li>
               <li><span class="kw-pill">Led 10+ Direct Reports</span></li>
-              <li><span class="kw-pill">Code Review &amp; Reliability Standards</span></li>
-              <li><span class="kw-pill">Cross-Team Technical Direction</span></li>
-              <li><span class="kw-pill">AI-Assisted Engineering (Claude, Cursor)</span></li>
-              <li>Build vs Reuse Decisions</li>
+              <li><span class="kw-pill">Architecture Governance</span></li>
+              <li><span class="kw-pill">Hiring &amp; Performance Reviews</span></li>
+              <li>Code Review &amp; Reliability Standards</li>
               <li>Requirements to Technical Specs</li>
-              <li>Incident Command &amp; RCA</li>
+              <li>Incident Response &amp; RCA</li>
+              <li>Agile / Scrum</li>
             </ul>
-            <p class="cap-footnote">Having also run product for the same platform, I scope designs against the business outcome they serve — which usually means building less, sooner, and more reliably.</p>
           </div>
         </div>
       </div>
@@ -1508,15 +827,12 @@
       <div class="section-container">
         <header class="section-head">
           <div class="section-tag-row">
-            <span class="section-index-badge">05</span>
-            <span class="pill-tag pill-tag--navy">JOURNEY</span>
+            <span class="section-index-badge">03</span>
+            <span class="pill-tag pill-tag--navy">CAREER</span>
           </div>
-          <h2 class="section-heading-editorial">Career Path &amp; Track Record</h2>
-          <p class="section-desc-editorial">
-            Enterprise systems engineering at SAP Labs, then end-to-end ownership of a multi-tenant EV charging platform.
-          </p>
+          <h2 class="section-heading-editorial">Career</h2>
+          <p class="section-desc-editorial">SAP Labs enterprise systems, then founding-engineer ownership of a multi-tenant EV charging platform.</p>
         </header>
-
         <div class="editorial-timeline">
           <div class="timeline-row timeline-row--active">
             <div class="timeline-row__side">
@@ -1530,14 +846,12 @@
             <div class="timeline-row__card">
               <div class="timeline-row__card-head">
                 <div>
-                  <h3 class="timeline-role">Staff Software Engineer</h3>
-                  <span class="timeline-corp">Elocity · Bangalore, India</span>
+                  <h3 class="timeline-role">Staff Software Engineer &amp; Technical Product Manager</h3>
+                  <span class="timeline-corp">Elocity · Bangalore</span>
                 </div>
-                <span class="pill-tag pill-tag--mint">ARCHITECTURE</span>
+                <span class="pill-tag pill-tag--mint">AI · ARCHITECTURE</span>
               </div>
-              <p class="timeline-desc">
-                Core distributed-systems architecture at a smart electric vehicle charging technology company, with a mandate that also covered technical product direction. Led EVLM from scratch to production in three months using AI-assisted development; designed and delivered Ops Copilot, an LLM operations assistant (stateless MCP server on EKS, tenant-isolated tool calls, RAG over runbooks, eval-gated releases); redesigned payments and user management for 5&times; concurrent sessions, ran the platform security and trust-boundary review, and set architecture governance across squads.
-              </p>
+              <p class="timeline-desc">Platform architecture and technical product direction at a smart electric vehicle charging technology company. Shipped Ops Copilot (LLM, MCP, RAG), took EVLM from scratch to production in about three months, led the payments and identity redesign (5&times; concurrent sessions), and managed 10+ direct reports.</p>
             </div>
           </div>
 
@@ -1553,13 +867,11 @@
               <div class="timeline-row__card-head">
                 <div>
                   <h3 class="timeline-role">Senior Software Engineer</h3>
-                  <span class="timeline-corp">Elocity · Bangalore, India</span>
+                  <span class="timeline-corp">Elocity · Bangalore</span>
                 </div>
                 <span class="pill-tag pill-tag--coral">DISTRIBUTED SYSTEMS</span>
               </div>
-              <p class="timeline-desc">
-                Built core backend services in NestJS, TypeScript, PostgreSQL, Elasticsearch, and Kafka — authentication, RBAC, subscription billing, and event-driven charging and payment pipelines. Optimised Redis caching and queries on hot endpoints and scaled Kubernetes deployments on EKS to 500K+ daily transactions at 99.9% availability.
-              </p>
+              <p class="timeline-desc">Founding engineer on the platform team. Built CPMS, AMS identity, payments, billing and tariffs from scratch in NestJS, PostgreSQL, Elasticsearch and Kafka; scaled EKS to 500K+ daily transactions at 99.9% availability; GitOps with Helm and Argo CD.</p>
             </div>
           </div>
 
@@ -1575,13 +887,11 @@
               <div class="timeline-row__card-head">
                 <div>
                   <h3 class="timeline-role">Software Developer</h3>
-                  <span class="timeline-corp">SAP Labs · Bangalore, India</span>
+                  <span class="timeline-corp">SAP Labs · Bangalore</span>
                 </div>
                 <span class="pill-tag pill-tag--gold">SAP CATALYST AWARD</span>
               </div>
-              <p class="timeline-desc">
-                Enterprise SaaS for insurance and banking customers in JavaScript, Node.js, and SQL. Concurrency control that improved SAP PM module performance 5&times;; hotfixes and RCAs for Multi Bank Connectivity across 115+ banks; four customer implementations including on-site delivery in Belgium.
-              </p>
+              <p class="timeline-desc">Enterprise SaaS for banking and insurance clients in JavaScript, Node.js and SQL. Concurrency control that made the SAP PM module 5&times; faster; production support for Multi-Bank Connectivity across 115+ banks; four client implementations, including on-site delivery in Belgium.</p>
             </div>
           </div>
 
@@ -1596,72 +906,49 @@
               <div class="timeline-row__card-head">
                 <div>
                   <h3 class="timeline-role">B.Tech, Computer Science &amp; Engineering</h3>
-                  <span class="timeline-corp">SJCE, Mysore · GPA 9.2 / 10.0</span>
+                  <span class="timeline-corp">SJCE, Mysore · GPA 9.2 / 10</span>
                 </div>
                 <span class="pill-tag pill-tag--navy">FOUNDATIONS</span>
               </div>
-              <p class="timeline-desc">
-                Computer science foundation in operating systems, algorithms, and databases. SAP Labs I-XP internship (chatbot proof of concept, Python email-listener adapter) and early data engineering at PiRuby (scraping automation over 5 GB of text and 1M metadata records).
-              </p>
+              <p class="timeline-desc">SAP Labs internship (enterprise chatbot proof of concept, Python email adapter). Founding engineer at PiRuby: data platform over 5 GB of text and 1M metadata records.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ═══════════════ SIDE PROJECTS (ENGINEERING FRAMING) ═══════════════ -->
+    <!-- ═══════════════ BUILT OUTSIDE WORK ═══════════════ -->
     <section class="section-editorial ev-domain-section" id="builds">
       <div class="section-container">
         <header class="section-head">
           <div class="section-tag-row">
-            <span class="section-index-badge">06</span>
+            <span class="section-index-badge">04</span>
             <span class="pill-tag pill-tag--coral">SIDE PROJECTS</span>
           </div>
           <h2 class="section-heading-editorial">Built Outside Work</h2>
-          <p class="section-desc-editorial">
-            Systems I designed and built solo, end to end — payments, enterprise data integration, and real-time services, for real users.
-          </p>
+          <p class="section-desc-editorial">Designed, built and run solo, for real users.</p>
         </header>
-
         <div class="ev-grid-editorial">
           <div class="domain-card">
             <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 15h3"/></svg></div>
             <span class="pill-tag pill-tag--mint">FULL-STACK · PAYMENTS</span>
-            <h3 class="domain-card__title">Event Booking Platform with Razorpay Payments</h3>
-            <p class="domain-card__desc">A complete event-registration application, comparable in scope to BookMyShow, for a dance studio's events: event discovery, day and time-slot selection, and online payment through a Razorpay integration. Designed and built solo, from data model and booking flow to payment integration.</p>
-            <p class="build-meta">Event catalogue · Slot inventory · Razorpay</p>
+            <h3 class="domain-card__title">Event Booking Platform</h3>
+            <p class="domain-card__desc">Event discovery, time-slot booking and Razorpay payments for a dance studio's events, built and run solo. ₹10L+ in bookings; saves 20+ person-days of operations per event.</p>
+            <p class="build-meta">Slot inventory · Razorpay · Automation</p>
           </div>
-
           <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg></div>
+            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
             <span class="pill-tag pill-tag--gold">DATA ENGINEERING</span>
-            <h3 class="domain-card__title">SAP-Integrated Data Pipelines &amp; Dashboards (BIAL)</h3>
-            <p class="domain-card__desc">Automated, end-to-end data pipelines from SAP systems into data-visualisation dashboards for Bangalore International Airport (BIAL), with no manual exports in the loop.</p>
-            <p class="build-meta">SAP source systems → Automated ingestion → Dashboards</p>
+            <h3 class="domain-card__title">SAP-Connected Dashboards for BIAL</h3>
+            <p class="domain-card__desc">Automated pipelines from SAP systems into dashboards for Bangalore International Airport, with no manual exports.</p>
+            <p class="build-meta">SAP → Automated ingestion → Dashboards</p>
           </div>
-
           <div class="domain-card">
             <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9l1.5-5h15L21 9"/><path d="M4 9v11h16V9"/><path d="M3 9h18"/><path d="M10 20v-6h4v6"/></svg></div>
-            <span class="pill-tag pill-tag--navy">SMALL-BUSINESS APPS</span>
-            <h3 class="domain-card__title">Applications for Early-Stage Businesses</h3>
-            <p class="domain-card__desc">Multiple applications for family members starting new businesses, each scoped, built, and delivered end to end as a one-person engineering team.</p>
-            <p class="build-meta">Requirements → Build → Delivery</p>
-          </div>
-
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l8.5 5v10L12 22l-8.5-5V7z"/><path d="M8 12h8"/></svg></div>
-            <span class="pill-tag pill-tag--teal">REAL-TIME SERVER</span>
-            <h3 class="domain-card__title">Poker &amp; Rummy Game Server</h3>
-            <p class="domain-card__desc">A customised multiplayer card-game server engine built on NestJS and Socket.io.</p>
+            <span class="pill-tag pill-tag--navy">REAL-TIME &amp; SMB APPS</span>
+            <h3 class="domain-card__title">Game Server &amp; Small-Business Apps</h3>
+            <p class="domain-card__desc">A multiplayer poker and rummy server on NestJS and Socket.io, plus applications for early-stage businesses, each scoped and shipped end to end.</p>
             <p class="build-meta">NestJS · Socket.io · WebSockets</p>
-          </div>
-
-          <div class="domain-card">
-            <div class="domain-card__icon"><svg class="eng-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h11M4 12h16M4 17h8"/><path d="M15 4l3 3-3 3"/></svg></div>
-            <span class="pill-tag pill-tag--berry">MERN STACK</span>
-            <h3 class="domain-card__title">Foodgasm — Food Delivery App</h3>
-            <p class="domain-card__desc">A food-delivery web application built on the MERN stack to work through a microservices-style delivery lifecycle end to end.</p>
-            <p class="build-meta">MongoDB · Express · React · Node.js</p>
           </div>
         </div>
       </div>
@@ -1672,12 +959,12 @@
       <div class="section-container">
         <header class="section-head">
           <div class="section-tag-row">
-            <span class="section-index-badge">07</span>
-            <span class="pill-tag pill-tag--berry">PHILOSOPHY</span>
+            <span class="section-index-badge">05</span>
+            <span class="pill-tag pill-tag--berry">ABOUT</span>
           </div>
-          <h2 class="section-heading-editorial">About &amp; Principles</h2>
+          <h2 class="section-heading-editorial">About</h2>
+          <p class="section-desc-editorial">Engineer by training, product owner by practice.</p>
         </header>
-
         <div class="about-grid-editorial">
           <div class="about-bio-card">
             <div class="about-profile-header">
@@ -1686,50 +973,40 @@
               </div>
               <div>
                 <h3 class="about-name">Deepak Bharadwaj</h3>
-                <span class="about-creds">Backend &amp; platform engineer · Product-minded</span>
+                <span class="about-creds">Backend, platform &amp; AI engineer · Product-minded</span>
                 <div class="about-meta-row">
                   <span class="about-loc">Bangalore, India</span>
                   <span class="about-sep">·</span>
-                  <span class="about-exp">9 Years Building Systems</span>
+                  <span class="about-exp">9 Years</span>
                 </div>
               </div>
             </div>
-
             <div class="about-narrative">
-              <p>
-                I learned engineering discipline at <strong>SAP Labs</strong>, where correctness under concurrency mattered because the customers were banks and insurers.
-              </p>
-              <p>
-                At <strong>Elocity</strong> I took founding-engineer-style ownership of a multi-tenant EV charging platform: designing services, writing the code, running the infrastructure, and answering the page when it broke. That platform grew to 500K+ daily transactions, and I grew into setting its technical direction.
-              </p>
-              <p>
-                I also spent time running product for that same platform. It made me a better engineer: I now push hard on what actually needs to be built, and then build it to stay up.
-              </p>
+              <p>At <strong>SAP Labs</strong> I learned correctness under concurrency, building for banks and insurers.</p>
+              <p>At <strong>Elocity</strong> I helped build a multi-tenant EV charging platform from scratch, ran product for it, and now build AI on top of it. Running product taught me to question what needs building, and then build it to stay up.</p>
+              <p><a class="text-accent cross-view-link" href="portfolio">Product view of this work ↗</a></p>
             </div>
           </div>
-
           <div class="about-side-stack">
             <div class="about-side-card">
-              <h3 class="about-side-title">Engineering Principles</h3>
+              <h3 class="about-side-title">At a Glance</h3>
               <ul class="principles-list">
-                <li><strong class="text-accent">Boring where possible:</strong> Proven components and simple designs, with novelty spent only where the problem demands it.</li>
-                <li><strong class="text-accent">Make failure explicit:</strong> Timeouts, retries, idempotency, and fallbacks are designed, not discovered in an incident.</li>
-                <li><strong class="text-accent">Data ownership is architecture:</strong> Clear owners for every table and topic prevent most cross-team coupling.</li>
-                <li><strong class="text-accent">Reliability is a feature:</strong> Throughput numbers mean little if the system degrades at peak.</li>
-                <li><strong class="text-accent">Raise the floor:</strong> Reviews, standards, and mentoring compound faster than individual heroics.</li>
+                <li><strong class="text-accent">Now:</strong> LLM assistants with MCP, RAG and evals on a live platform</li>
+                <li><strong class="text-accent">Scale:</strong> 500K+ daily transactions at 99.9% availability</li>
+                <li><strong class="text-accent">Speed:</strong> Greenfield product to production in about three months</li>
+                <li><strong class="text-accent">Team:</strong> 10+ direct reports</li>
               </ul>
             </div>
-
             <div class="about-side-card">
-              <h3 class="about-side-title">Honors &amp; Recognition</h3>
+              <h3 class="about-side-title">Honours &amp; Recognition</h3>
               <ul class="awards-list">
                 <li>
                   <strong class="award-name">SAP Catalyst Award (2020)</strong>
-                  <span class="award-desc">Recognised for engineering delivery and banking-connector reliability.</span>
+                  <span class="award-desc">Engineering delivery and banking-connector reliability.</span>
                 </li>
                 <li>
                   <strong class="award-name">Appreciation Letter, RubyPixels (2017)</strong>
-                  <span class="award-desc">Commended for early technical contribution.</span>
+                  <span class="award-desc">Early technical contribution.</span>
                 </li>
                 <li>
                   <strong class="award-name">Best Outgoing Student Award (2012)</strong>
@@ -1747,12 +1024,12 @@
       <div class="section-container">
         <header class="section-head">
           <div class="section-tag-row">
-            <span class="section-index-badge">08</span>
+            <span class="section-index-badge">06</span>
             <span class="pill-tag pill-tag--coral">CONNECT</span>
           </div>
           <h2 class="section-heading-editorial">Get in Touch</h2>
           <p class="section-desc-editorial">
-            Open to Staff and Principal engineering, platform, and founding-engineer roles — Bangalore or remote.
+            Open to Staff and Principal engineering, AI platform and founding-engineer roles — Bangalore or remote.
           </p>
         </header>
 
@@ -1760,7 +1037,7 @@
           <div class="contact-hub-top">
             <div class="contact-badge-pill">DIRECT INQUIRY · FASTEST RESPONSE</div>
             <h3 class="contact-hub-title">Let's talk about the system you're building</h3>
-            <p class="contact-hub-sub">Scaling an event-driven platform, hardening multi-tenant infrastructure, or standing up a new system from zero — my inbox is open.</p>
+            <p class="contact-hub-sub">Production AI on real data, an event-driven platform at scale, or a new system from zero: my inbox is open.</p>
           </div>
 
           <div class="contact-action-bar">
@@ -1844,14 +1121,12 @@
           <span class="nav-brand__mark">DB</span>
           <div class="nav-brand__meta">
             <span class="nav-brand__name">DEEPAK BHARADWAJ</span>
-            <span class="nav-brand__sub">SYSTEMS &times; PLATFORM</span>
+            <span class="nav-brand__sub">SYSTEMS &times; AI</span>
           </div>
         </a>
         <div class="footer-quick-links">
-          <a href="#projects">Systems</a>
-          <a href="#highlights">Highlights</a>
-          <a href="#approach">Principles</a>
-          <a href="#platform">Platform</a>
+          <a href="#projects">Work</a>
+          <a href="#capabilities">Expertise</a>
           <a href="#career">Career</a>
           <a href="#builds">Side Projects</a>
           <a href="#about">About</a>
@@ -1860,7 +1135,7 @@
       </div>
       <div class="footer-bottom">
         <span class="footer-copy">&copy; 2026 Deepak Bharadwaj. All rights reserved.</span>
-        <span class="footer-credit">Semantic HTML5, modern CSS &amp; vanilla JS.</span>
+        <span class="footer-credit">Engineering view · <a href="portfolio">Product view ↗</a></span>
       </div>
     </div>
   </footer>
