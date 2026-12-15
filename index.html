@@ -1123,10 +1123,107 @@
             </div>
           </article>
 
+          <!-- Ops Copilot -->
+          <article class="case-card" id="case-ops-copilot">
+            <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
+              <div class="case-card__num">02</div>
+              <div class="case-card__meta">
+                <h3 class="case-card__title">Ops Copilot — Natural-Language Analytics &amp; Charger Diagnostics for Operators</h3>
+                <div class="case-card__tags">
+                  <span class="case-badge">AI Product · 0 &rarr; 1</span>
+                  <span class="case-sep">·</span>
+                  <span class="case-corp">Elocity CPMS</span>
+                  <span class="case-sep">·</span>
+                  <span class="case-metric">LLM + MCP + RAG</span>
+                </div>
+              </div>
+              <div class="case-card__chevron" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </div>
+            </div>
+
+            <div class="case-card__drawer">
+              <div class="case-card__grid">
+                <div class="case-box">
+                  <span class="case-box__label">PRODUCT PROBLEM</span>
+                  <h4 class="case-box__title">Operators Needed Answers, Not More Dashboards</h4>
+                  <p>Charge point operators and internal teams spend time pulling analytics and diagnosing charger issues across a multi-tenant platform. Ops Copilot lets them ask in plain language and get answers grounded in their own data and in the team's runbooks.</p>
+                </div>
+
+                <div class="case-box">
+                  <span class="case-box__label">MY ROLE</span>
+                  <h4 class="case-box__title">AI Product Strategy &amp; Delivery</h4>
+                  <p>Drove AI product strategy across intelligent assistants, conversational analytics and natural-language insights, then designed and delivered Ops Copilot: scope, trust and safety requirements, architecture, and the evaluation bar for release.</p>
+                </div>
+
+                <div class="case-box case-box--wide">
+                  <span class="case-box__label">PRODUCT DECISIONS THAT BUILT TRUST</span>
+                  <h4 class="case-box__title">Trust Was the Product Requirement</h4>
+                  <ul class="case-check-list">
+                    <li><strong class="text-accent">Stateless MCP server on EKS:</strong> platform capabilities are exposed to the model as Model Context Protocol tools from a stateless service, so it scales and deploys like the rest of the platform.</li>
+                    <li><strong class="text-accent">Tenant isolation through existing identity:</strong> every tool call runs under the caller's AMS OAuth identity, so the assistant can only reach the data that tenant already owns.</li>
+                    <li><strong class="text-accent">RAG over runbooks:</strong> diagnostic answers are grounded in the team's own operational runbooks, not in the model's general knowledge.</li>
+                    <li><strong class="text-accent">Numbers are verified, not trusted:</strong> figures in an answer are checked deterministically against source data before they reach the operator.</li>
+                    <li><strong class="text-accent">Evals as a release gate:</strong> an evaluation harness has to pass before a prompt, tool or model change ships.</li>
+                  </ul>
+                </div>
+
+
+                <div class="case-box case-box--diagram">
+                  <span class="case-box__label">REQUEST PATH</span>
+                  <div class="arch-flow arch-flow--evlm">
+                    <div class="arch-step">
+                      <span class="arch-chip arch-chip--client">1. Operator Question</span>
+                      <span class="arch-sub">Natural language</span>
+                    </div>
+                    <div class="arch-arrow" aria-hidden="true">→</div>
+                    <div class="arch-step">
+                      <span class="arch-chip arch-chip--gw">2. AMS OAuth</span>
+                      <span class="arch-sub">Tenant-scoped identity</span>
+                    </div>
+                    <div class="arch-arrow" aria-hidden="true">→</div>
+                    <div class="arch-step">
+                      <span class="arch-chip arch-chip--srv">3. MCP Tools + RAG</span>
+                      <span class="arch-sub">Platform data &amp; runbooks</span>
+                    </div>
+                    <div class="arch-arrow" aria-hidden="true">→</div>
+                    <div class="arch-step">
+                      <span class="arch-chip arch-chip--db">4. Verify Numbers</span>
+                      <span class="arch-sub">Deterministic checks</span>
+                    </div>
+                    <div class="arch-arrow" aria-hidden="true">→</div>
+                    <div class="arch-step">
+                      <span class="arch-chip arch-chip--srv">5. Answer</span>
+                      <span class="arch-sub">Eval-gated releases</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="case-box case-box--metric">
+                  <span class="case-box__label">WHAT IT DELIVERS</span>
+                  <div class="outcome-stat-row">
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">2</span>
+                      <span class="outcome-stat__text">Use cases: analytics &amp; diagnostics</span>
+                    </div>
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">Tenant</span>
+                      <span class="outcome-stat__text">Data stays inside each tenant</span>
+                    </div>
+                    <div class="outcome-stat">
+                      <span class="outcome-stat__num">Gated</span>
+                      <span class="outcome-stat__text">Evals before every release</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
           <!-- Project 2: Scaling an EV Platform -->
           <article class="case-card" id="case-platform-scale">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">02</div>
+              <div class="case-card__num">03</div>
               <div class="case-card__meta">
                 <h3 class="case-card__title">Scaling an AI-Enabled EV Platform to 500K+ Daily Transactions</h3>
                 <div class="case-card__tags">
@@ -1224,7 +1321,7 @@
           <!-- Project 3: Product Lifecycle Leadership -->
           <article class="case-card" id="case-product-lifecycle">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">03</div>
+              <div class="case-card__num">04</div>
               <div class="case-card__meta">
                 <h3 class="case-card__title">Leading End-to-End Product Lifecycle for Mission-Critical EV Software</h3>
                 <div class="case-card__tags">
@@ -1287,7 +1384,7 @@
           <!-- Project 4: EV Protocol Integration (OCPP & OCPI) -->
           <article class="case-card" id="case-ev-interop">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">04</div>
+              <div class="case-card__num">05</div>
               <div class="case-card__meta">
                 <h3 class="case-card__title">EV Protocol Integration: OCPP 1.6/2.0 &amp; OCPI Roaming</h3>
                 <div class="case-card__tags">
@@ -1346,7 +1443,7 @@
           <!-- Project 5: Multi-Dimensional Tariffs & Billing -->
           <article class="case-card" id="case-billing-tariffs">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">05</div>
+              <div class="case-card__num">06</div>
               <div class="case-card__meta">
                 <h3 class="case-card__title">Multi-Dimensional Tariffs &amp; Automated Revenue-Share Billing</h3>
                 <div class="case-card__tags">
@@ -1405,7 +1502,7 @@
           <!-- Project 6: Enterprise SAP Performance & Reliability -->
           <article class="case-card" id="case-enterprise-sap">
             <div class="case-card__header" role="button" tabindex="0" aria-expanded="false">
-              <div class="case-card__num">06</div>
+              <div class="case-card__num">07</div>
               <div class="case-card__meta">
                 <h3 class="case-card__title">Enterprise Performance &amp; Banking Connector Reliability at Scale</h3>
                 <div class="case-card__tags">
@@ -1683,6 +1780,9 @@
               <h3 class="cap-card__title">AI &amp; Emerging Tech Engineering</h3>
             </div>
             <ul class="cap-pill-list">
+              <li><span class="kw-pill">LLM Assistants &amp; Conversational Analytics</span></li>
+              <li><span class="kw-pill">MCP Servers &amp; LLM Tool Calling</span></li>
+              <li><span class="kw-pill">RAG &amp; Eval-Gated Releases</span></li>
               <li><span class="kw-pill">Time-Series Predictive ML (Load Forecasting)</span></li>
               <li><span class="kw-pill">Streaming IoT Telemetry Anomaly Detection</span></li>
               <li><span class="kw-pill">Constrained Optimization Algorithms</span></li>
@@ -1691,8 +1791,10 @@
               <li>API Schema Integration for AI Agents (MCP/OpenAPI)</li>
               <li>Practical ML Utility vs. Compute Cost Evaluation</li>
               <li>Model Fallback Gates &amp; Deterministic Guardrails</li>
+              <li>Prompt Caching &amp; SSE Streaming</li>
+              <li>AI-Assisted Development (Claude, Cursor)</li>
             </ul>
-            <p class="cap-footnote">Focused on practical production AI integration, operational velocity, and high-impact business workflows across EVLM and CPMS platforms.</p>
+            <p class="cap-footnote">Focused on practical production AI integration, operational velocity, and high-impact business workflows across EVLM, CPMS and the Ops Copilot LLM assistant.</p>
           </div>
 
         </div>
@@ -1736,7 +1838,7 @@
                 <span class="pill-tag pill-tag--mint">PRODUCT LEADERSHIP</span>
               </div>
               <p class="timeline-desc">
-                Leading the product lifecycle for an AI-enabled EV charging SaaS platform and greenfield EVLM. Directing technical PRDs, predictive ML load forecasting models, dynamic demand-response optimization, automated telemetry anomaly detection, and platform scalability.
+                Leading the product lifecycle for an AI-enabled EV charging SaaS platform and greenfield EVLM. Driving AI product strategy across intelligent assistants, conversational analytics and natural-language insights, including Ops Copilot, an LLM assistant built on MCP tool calling, RAG and eval-gated releases. Directing technical PRDs, predictive ML load forecasting models, dynamic demand-response optimization, automated telemetry anomaly detection, and platform scalability.
               </p>
             </div>
           </div>
